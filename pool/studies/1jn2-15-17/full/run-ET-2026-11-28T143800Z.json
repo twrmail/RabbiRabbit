@@ -1,0 +1,108 @@
+{
+ "schema": "themed_study_run_v1",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-28T14:38:00Z",
+ "destinations": {
+  "road": "James 4:4",
+  "hill": "Romans 8:7"
+ },
+ "key": "ET",
+ "set": "1jn2-15-17",
+ "attempts": [
+  {
+   "n": 1,
+   "cost": 0.1087,
+   "usage": {
+    "input_tokens": 17808,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3685,
+    "output_tokens_details": {
+     "thinking_tokens": 1721
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [
+    [
+     "W7",
+     "rabbi_road: number 1 not in evidence"
+    ],
+    [
+     "W2",
+     "over_the_hill: evidence ['1JN.2.15'] not allowed here"
+    ]
+   ],
+   "stats": {
+    "ai_chars": 3950,
+    "teacher_chars": 3236,
+    "ai_share": 54,
+    "teachers": 5,
+    "quotations": 6
+   },
+   "reply": "{\"title\": \"Whose Love Fills the Heart? A Study of 1 John 2:15-17\",\n\"opening\": {\"text\": \"Every one of us loves something. The question is what, and how much room it takes up. These three verses open with a plain command not to love the world or the things in it. They give a reason: love for the world and the Father's love do not live in the same heart. They name three things the world offers, the lust of the flesh, the lust of the eyes, and the pride of life. Then they point to what lasts. The world is passing away, but the one who does God's will remains forever. For a new believer this is not a list of joys taken away. It is an invitation to put your heart where it will not be lost.\", \"evidence\": [\"1JN.2.15\", \"1JN.2.16\", \"1JN.2.17\"]},\n\"sections\": [\n{\"heading\": \"Clearing the Field for a Better Love\", \"verses\": [15], \"flow\": [\n{\"text\": \"The verse begins with a command and ends with a warning. Love not the world, and if anyone does, the Father's love is not in him. That sounds harsh until you picture it the way Augustine does. He describes a field that someone means to plant. Before any good seed goes in, the ground has to be cleared. Here is how he puts it.\", \"evidence\": [\"AUG2.15.1.02\", \"1JN.2.15\"]},\n{\"quote\": \"AUG2.15.1.02\", \"from\": 1, \"to\": 5},\n{\"text\": \"So the command is not there to make you poorer. It makes room for something better to grow. Matthew Henry looks at the same warning and gives a reason from the heart itself.\", \"evidence\": [\"MHC2.15.03\", \"1JN.2.15\"]},\n{\"quote\": \"MHC2.15.03\", \"from\": 1, \"to\": 3},\n{\"text\": \"A heart has only so much room. Think of a week in which everything you wanted was something you could buy, watch, or win. You would not have to decide against God. The wanting would simply leave no space for him. That is why the passage speaks so firmly about where the heart is set.\", \"evidence\": [\"1JN.2.15\", \"MHC2.15.03\"]}\n]},\n{\"heading\": \"Three Doors the World Comes Through\", \"verses\": [16], \"flow\": [\n{\"text\": \"The next verse does not leave the world vague. It names three things: the lust of the flesh, the lust of the eyes, and the pride of life. It says none of them is the Father's, but all belong to the world. John Wesley puts a plain meaning on each one.\", \"evidence\": [\"WES2.16.01\", \"1JN.2.16\"]},\n{\"quote\": \"WES2.16.01\", \"from\": 1, \"to\": 3},\n{\"text\": \"These reach us in ordinary ways: a craving for comfort, a longing for what we see in someone else's hands, a wish to be admired. Albert Barnes shows how plain the first of these is.\", \"evidence\": [\"BAR2.16.03\", \"1JN.2.16\"]},\n{\"quote\": \"BAR2.16.03\", \"from\": 0, \"to\": 2},\n{\"text\": \"The verse says none of this comes from the Father. We are not meant to feel guilty for being human. We are meant to notice where such wants come from, and to refuse to let them rule us.\", \"evidence\": [\"1JN.2.16\", \"MHC2.16.05\"]}\n]},\n{\"heading\": \"What Fades and What Remains\", \"verses\": [17], \"flow\": [\n{\"text\": \"The last verse gives the reason that holds the rest together. The world is passing away along with its lusts, but the one who does God's will remains forever. Matthew Henry points to how quickly the things we chase begin to wither.\", \"evidence\": [\"MHC2.17.01\", \"1JN.2.17\"]},\n{\"quote\": \"MHC2.17.01\", \"from\": 3, \"to\": 5},\n{\"text\": \"That is a sobering picture, but the verse does not end there. John Calvin helps us see what is being set against all that fading. He also answers the worry any honest beginner will have: what if I do not do God's will perfectly?\", \"evidence\": [\"CAL2.17.02\", \"1JN.2.17\"]},\n{\"quote\": \"CAL2.17.02\", \"from\": 1, \"to\": 3},\n{\"text\": \"So the choice is not between a gray life and a bright one. It is between a love that fades and a love that stays. You are invited to put your weight on what lasts.\", \"evidence\": [\"1JN.2.17\", \"CAL2.17.02\"]}\n]}\n],\n\"rabbi_road\": {\"text\": \"Turn now to James 4:4, which uses a sharper picture: friendship with the world is hostility toward God, and anyone who wants to be the world's friend makes himself God's enemy. A straight reading of the passage in 1 John might leave us thinking only of habits and things to avoid. James shows that the issue is loyalty. Matthew Henry reads this verse as a picture of faithfulness, where giving our best affection to the world is like leaving the one we belong to. That makes sense of the earlier warning that the Father's love is not in the one who loves the world. The heart is not neutral ground. It is promised somewhere. Come back to the three verses with this in mind, and the command not to love the world reads less like a rule and more like a call to stay true to the one who loves you first.\", \"evidence\": [\"JAS.4.4\", \"1JN.2.15\", \"1JN.2.16\", \"1JN.2.17\", \"MHC4.4.01\", \"MHC4.4.02\"], \"quote\": [\"MHC4.4.01\", \"MHC4.4.02\"], \"prompt\": \"Where does your best affection tend to go in an ordinary week, and what would it look like to give it back to the Father?\"},\n\"over_the_hill\": {\"text\": \"Next we travel to Romans 8:7, which speaks of a mind that is hostile toward God and cannot submit to his law. If this week's verses show what the heart can be drawn toward, that verse looks at the mind behind the drawing. Come along and see what it adds.\", \"evidence\": [\"ROM.8.7\", \"1JN.2.15\"]}\n}"
+  },
+  {
+   "n": 2,
+   "cost": 0.0996,
+   "usage": {
+    "input_tokens": 19856,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2666,
+    "output_tokens_details": {
+     "thinking_tokens": 714
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [],
+   "stats": {
+    "ai_chars": 3939,
+    "teacher_chars": 3236,
+    "ai_share": 54,
+    "teachers": 5,
+    "quotations": 6
+   },
+   "reply": "{\"title\": \"Whose Love Fills the Heart? A Study of 1 John 2:15-17\",\n\"opening\": {\"text\": \"Every one of us loves something. The question is what, and how much room it takes up. These three verses open with a plain command not to love the world or the things in it. They give a reason: love for the world and the Father's love do not live in the same heart. They name three things the world offers, the lust of the flesh, the lust of the eyes, and the pride of life. Then they point to what lasts. The world is passing away, but the one who does God's will remains forever. For a new believer this is not a list of joys taken away. It is an invitation to put your heart where it will not be lost.\", \"evidence\": [\"1JN.2.15\", \"1JN.2.16\", \"1JN.2.17\"]},\n\"sections\": [\n{\"heading\": \"Clearing the Field for a Better Love\", \"verses\": [15], \"flow\": [\n{\"text\": \"The verse begins with a command and ends with a warning. Love not the world, and if anyone does, the Father's love is not in him. That sounds harsh until you picture it the way Augustine does. He describes a field that someone means to plant. Before any good seed goes in, the ground has to be cleared. Here is how he puts it.\", \"evidence\": [\"AUG2.15.1.02\", \"1JN.2.15\"]},\n{\"quote\": \"AUG2.15.1.02\", \"from\": 1, \"to\": 5},\n{\"text\": \"So the command is not there to make you poorer. It makes room for something better to grow. Matthew Henry looks at the same warning and gives a reason from the heart itself.\", \"evidence\": [\"MHC2.15.03\", \"1JN.2.15\"]},\n{\"quote\": \"MHC2.15.03\", \"from\": 1, \"to\": 3},\n{\"text\": \"A heart has only so much room. Think of a week in which everything you wanted was something you could buy, watch, or win. You would not have to decide against God. The wanting would simply leave no space for him. That is why the passage speaks so firmly about where the heart is set.\", \"evidence\": [\"1JN.2.15\", \"MHC2.15.03\"]}\n]},\n{\"heading\": \"Three Doors the World Comes Through\", \"verses\": [16], \"flow\": [\n{\"text\": \"The next verse does not leave the world vague. It names three things: the lust of the flesh, the lust of the eyes, and the pride of life. It says none of them is the Father's, but all belong to the world. John Wesley puts a plain meaning on each one.\", \"evidence\": [\"WES2.16.01\", \"1JN.2.16\"]},\n{\"quote\": \"WES2.16.01\", \"from\": 1, \"to\": 3},\n{\"text\": \"These reach us in ordinary ways: a craving for comfort, a longing for what we see in someone else's hands, a wish to be admired. Albert Barnes shows how plain the first of these is.\", \"evidence\": [\"BAR2.16.03\", \"1JN.2.16\"]},\n{\"quote\": \"BAR2.16.03\", \"from\": 0, \"to\": 2},\n{\"text\": \"The verse says none of this comes from the Father. We are not meant to feel guilty for being human. We are meant to notice where such wants come from, and to refuse to let them rule us.\", \"evidence\": [\"1JN.2.16\", \"MHC2.16.05\"]}\n]},\n{\"heading\": \"What Fades and What Remains\", \"verses\": [17], \"flow\": [\n{\"text\": \"The last verse gives the reason that holds the rest together. The world is passing away along with its lusts, but the one who does God's will remains forever. Matthew Henry points to how quickly the things we chase begin to wither.\", \"evidence\": [\"MHC2.17.01\", \"1JN.2.17\"]},\n{\"quote\": \"MHC2.17.01\", \"from\": 3, \"to\": 5},\n{\"text\": \"That is a sobering picture, but the verse does not end there. John Calvin helps us see what is being set against all that fading. He also answers the worry any honest beginner will have: what if I do not do God's will perfectly?\", \"evidence\": [\"CAL2.17.02\", \"1JN.2.17\"]},\n{\"quote\": \"CAL2.17.02\", \"from\": 1, \"to\": 3},\n{\"text\": \"So the choice is not between a gray life and a bright one. It is between a love that fades and a love that stays. You are invited to put your weight on what lasts.\", \"evidence\": [\"1JN.2.17\", \"CAL2.17.02\"]}\n]}\n],\n\"rabbi_road\": {\"text\": \"Turn now to James 4:4, which uses a sharper picture: friendship with the world is hostility toward God, and anyone who wants to be the world's friend makes himself God's enemy. A straight reading of our three verses might leave us thinking only of habits and things to avoid. James shows that the issue is loyalty. Matthew Henry reads this verse as a picture of unfaithfulness, where giving our best affection to the world is like forsaking the one we are devoted to. That makes sense of the earlier warning that the Father's love is not in the one who loves the world. The heart is not neutral ground. It is given somewhere. Come back to the study verses with this in mind, and the command not to love the world reads less like a rule and more like a call to stay faithful to the Father.\", \"evidence\": [\"JAS.4.4\", \"1JN.2.15\", \"1JN.2.16\", \"1JN.2.17\", \"MHC4.4.01\", \"MHC4.4.02\"], \"quote\": [\"MHC4.4.01\", \"MHC4.4.02\"], \"prompt\": \"Where does your best affection tend to go in an ordinary week, and what would it look like to give it back to the Father?\"},\n\"over_the_hill\": {\"text\": \"Next we travel to Romans 8:7, which speaks of a mind that is hostile toward God and is not subject to his law. If this week's verses show what the heart can be drawn toward, that verse looks at the mind behind the drawing. Come along and see what it adds.\", \"evidence\": [\"ROM.8.7\"]}\n}"
+  }
+ ],
+ "spent": 0.2411,
+ "result": "passed",
+ "critic": {
+  "cost": 0.0329,
+  "usage": {
+   "input_tokens": 5944,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1002,
+   "output_tokens_details": {
+    "thinking_tokens": 899
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "notes": [
+   {
+    "where": "sections[1].flow[3].evidence",
+    "issue": "The evidence cites MHC2.16.05, which is not among the supplied sources. The claim is supported only by 1 John 2:16, so the citation points to a passage that does not exist here.",
+    "severity": "minor"
+   }
+  ]
+ }
+}

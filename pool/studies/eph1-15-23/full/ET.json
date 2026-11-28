@@ -1,0 +1,223 @@
+{
+ "schema": "study_themed_v1",
+ "model": "claude-sonnet-5-5",
+ "built": "2026-11-28T14:35:37Z",
+ "destinations": {
+  "road": "Isaiah 11:2",
+  "hill": "Isaiah 61:1"
+ },
+ "profile": "free",
+ "study": {
+  "title": "Eyes Opened to the Power Behind You",
+  "opening": {
+   "text": "Some prayers ask for things. This one asks for sight. The passage begins with thanks for people whose faith in the Lord Jesus and love for all the saints had been heard of from far away. Then it turns into a request that God would open the eyes of their hearts, so they could see what they have already been given. It names three things to see: the hope of God's calling, the riches of his inheritance in the saints, and a power toward believers that is hard to put into words. That power is the same strength that raised Christ from the dead and seated him above every name. If you are new to following Jesus, this is a good place to begin. It shows how large the life you have stepped into really is.",
+   "evidence": [
+    "EPH.1.15",
+    "EPH.1.16",
+    "EPH.1.17",
+    "EPH.1.18",
+    "EPH.1.19",
+    "EPH.1.20"
+   ]
+  },
+  "sections": [
+   {
+    "heading": "Thanks and prayer, side by side",
+    "verses": [
+     15,
+     16
+    ],
+    "flow": [
+     {
+      "text": "The passage starts warmly. The one praying has heard about faith in the Lord Jesus and love toward all the saints, and answers with thanks that does not stop and with prayer that names these people. John Chrysostom is struck by how wide that affection runs. He pictures a heart carrying whole cities and peoples, and giving thanks as if each person were a gift to himself.",
+      "evidence": [
+       "EPH.1.15",
+       "EPH.1.16",
+       "CHR1.15-16.1.01"
+      ]
+     },
+     {
+      "quote": "CHR1.15-16.1.01",
+      "from": 0,
+      "to": 1
+     },
+     {
+      "text": "Notice that the thanks does not end the prayer. Thanks comes first, and then the asking begins. John Calvin explains why this matters. Good news about a believer's faith is not a reason to stop praying for that believer. It is a reason to ask for more.",
+      "evidence": [
+       "EPH.1.16",
+       "CAL1.16.01"
+      ]
+     },
+     {
+      "quote": "CAL1.16.01",
+      "from": 3,
+      "to": 5
+     },
+     {
+      "text": "If you are young in the faith, take heart. You are not expected to have arrived. The way these verses are written, thanks for what God has done and hunger for what he will still do belong together.",
+      "evidence": [
+       "EPH.1.15",
+       "EPH.1.16"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Seeing what is already yours",
+    "verses": [
+     17,
+     18,
+     19
+    ],
+    "flow": [
+     {
+      "text": "Now the prayer says what it wants: that God, the Father of glory, would give a spirit of wisdom and revelation in knowing him, and light for the eyes of the heart. John Wesley says these are the eyes we use to discern the things of God, and he spells out what they are meant to see.",
+      "evidence": [
+       "EPH.1.17",
+       "EPH.1.18",
+       "WES1.18.01"
+      ]
+     },
+     {
+      "quote": "WES1.18.01",
+      "from": 1,
+      "to": 4
+     },
+     {
+      "text": "Matthew Henry takes the first of these, the hope of his calling, and lingers over it. To him, being a Christian is a calling, and a calling carries a hope inside it. He thinks knowing that hope well can change how we live.",
+      "evidence": [
+       "EPH.1.18",
+       "MHC1.18.02"
+      ]
+     },
+     {
+      "quote": "MHC1.18.02",
+      "from": 3,
+      "to": 6
+     },
+     {
+      "text": "Then comes the third request, for a power toward us who believe, matching the strength worked in Christ when God raised him. Albert Barnes reads this as meaning that the strength which brings a sinner to faith is of the same kind as the strength that raises the dead.",
+      "evidence": [
+       "EPH.1.19",
+       "EPH.1.20",
+       "BAR1.19.04"
+      ]
+     },
+     {
+      "quote": "BAR1.19.04",
+      "from": 2,
+      "to": 4
+     },
+     {
+      "text": "So the faith you have is not a small thing you managed to muster. According to these verses, something much greater than you is at work in you.",
+      "evidence": [
+       "EPH.1.19"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Raised, seated, and given as Head",
+    "verses": [
+     20,
+     21,
+     22,
+     23
+    ],
+    "flow": [
+     {
+      "text": "Here the passage lifts its eyes to Christ. God raised him from the dead and seated him at his right hand, far above every rule, authority, power, dominion and every name, in this age and the one to come. John Calvin says we are meant to look to him because the same power is still hidden in us, and the cross-shaped weakness of our days hides it. In Christ we can see it plainly.",
+      "evidence": [
+       "EPH.1.20",
+       "EPH.1.21",
+       "CAL1.20.05"
+      ]
+     },
+     {
+      "quote": "CAL1.20.05",
+      "from": 0,
+      "to": 2
+     },
+     {
+      "text": "Yet Christ's place is not for himself alone. Everything is put under his feet, and he is given as head over all things for the assembly, which is his body. The commentary of Jamieson, Fausset and Brown draws out what a head means here. It is more than rule. It is union. Where the Head is, the body is not cut off from him.",
+      "evidence": [
+       "EPH.1.22",
+       "EPH.1.23",
+       "JFB1.22.02"
+      ]
+     },
+     {
+      "quote": "JFB1.22.02",
+      "from": 1,
+      "to": 2
+     },
+     {
+      "text": "Barnes hears comfort in this. If every power in heaven and earth is under the one who is Head of the church, then the church is not left to the mercy of any of them.",
+      "evidence": [
+       "EPH.1.22",
+       "EPH.1.23",
+       "BAR1.22.04"
+      ]
+     },
+     {
+      "quote": "BAR1.22.04",
+      "from": 0,
+      "to": 1
+     },
+     {
+      "text": "That is where this prayer leaves us. The power that raised Christ belongs to the one who reigns over everything, and he has joined himself to a people who now include you.",
+      "evidence": [
+       "EPH.1.20",
+       "EPH.1.22",
+       "EPH.1.23"
+      ]
+     }
+    ]
+   }
+  ],
+  "rabbi_road": {
+   "text": "Isaiah tells of a Spirit resting on someone, the spirit of wisdom and understanding, of counsel and might, of knowledge and of the fear of the LORD. Set that beside the prayer in Ephesians, which asks that believers be given a spirit of wisdom and revelation. The echo is plain. Gill reads the Isaiah verse as speaking of Christ, filled with the Spirit and anointed, and he adds that Christ gives wisdom and understanding to his disciples and, more or less, to all his people. If that is right, the prayer in Ephesians is not asking for something foreign. It asks that what rested on Christ would also be given to those who belong to him. The Christ in whom that Spirit rested is the one the study passage shows raised up and set over all things. Coming back to Ephesians, the wisdom you are asked to pray for is a share in the Spirit that rested on the one who reigns. The same one is the Head to whom you now belong.",
+   "evidence": [
+    "ISA.11.2",
+    "EPH.1.17",
+    "EPH.1.20",
+    "EPH.1.22",
+    "GIL11.2.03",
+    "GIL11.2.04"
+   ],
+   "quote": [
+    "GIL11.2.03",
+    "GIL11.2.04"
+   ],
+   "prompt": "Where in your life this week do you most need the wisdom this prayer asks for, and what would it look like to ask for it by name?"
+  },
+  "over_the_hill": {
+   "text": "Next we meet another voice speaking of the Spirit resting on him. It tells of good news for the humble, healing for the broken-hearted, and freedom for those who are bound. After seeing power and glory above all names, we turn to what that power does for people who are weak.",
+   "evidence": [
+    "ISA.61.1"
+   ]
+  }
+ },
+ "critic": {
+  "model": "claude-sonnet-5-5",
+  "notes": [
+   {
+    "where": "opening",
+    "issue": "The text says the faith and love were heard of \"from far away.\" Ephesians 1:15 says only that Paul heard of them, and nothing about distance.",
+    "severity": "minor"
+   },
+   {
+    "where": "sections[2].flow[0]",
+    "issue": "Calvin is made to say that \"the same power is still hidden in us.\" His passage says Christ is the mirror for seeing what the weakness of the cross hides in us, namely righteousness, salvation and glory. He does not call it the resurrection power in believers.",
+    "severity": "minor"
+   },
+   {
+    "where": "rabbi_road",
+    "issue": "The Isaiah–Ephesians link is stated as plain fact (\"The echo is plain\"), and the wisdom believers pray for is called \"a share in the Spirit that rested on the one who reigns.\" Gill does not connect Isaiah 11:2 to Ephesians 1, and says only that Christ imparts wisdom to his disciples. This is the AI's own inference, presented with more certainty than the sources support.",
+    "severity": "minor"
+   }
+  ],
+  "ok": true,
+  "raw": null
+ }
+}
