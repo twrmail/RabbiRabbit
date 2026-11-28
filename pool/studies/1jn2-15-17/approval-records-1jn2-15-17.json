@@ -1,1 +1,21 @@
-{}
+{
+ "ET": {
+  "approver": null,
+  "timestamp": null,
+  "status": "pending",
+  "fingerprints": {
+   "source": "22d5fe7f4439fcd9093c7af59e4b51dd5f2bf607c1dd27bc41d6beb440c71368",
+   "pieces": "4cfcfc461339389b08a24c3c06cd566a5357baca529e115d625f89c8cff8a0fb",
+   "frame": "7fa70d1cd23351f3d4c0c13c4dc962fbaed253a508abb942ea736b854905240d"
+  },
+  "frame_version": "frame_v2",
+  "build": "public",
+  "validator": {
+   "passed": true,
+   "build": "public"
+  },
+  "accepted_gaps": [],
+  "gaps_at_creation": [],
+  "note": "1 John 2:15-17 study ET, Whose Love Fills the Heart? A Study of 1 John 2:15-17"
+ }
+}

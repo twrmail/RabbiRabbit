@@ -118,10 +118,12 @@ The page carries one note at the top: Scripture and public-domain commentary, wi
 Rails (`check`): T1 a quotation follows narrative that names its teacher and cites it; T2 every verse in exactly one section, in order,
 two to five sections; T3 every section with verses quotes, and only passages on its verses; T4 real passages and sentence numbers, no
 passage twice; T5 at most 6 sentences / 1,300 characters per quotation, 7,000 in all; T6 at least four teachers, none more than twice,
-at most 12 quotations; T7 no quotation starts on a sentence that leans on the one before; plus the free-profile rails of the full study
+at most 12 quotations; T7 no quotation starts on a sentence that leans on the one before; T8 every verse is covered by some
+quotation; T9 each section with verses quotes at least two teachers (Tom, Nov 28: fair to every verse, free in how verses are grouped); plus the free-profile rails of the full study
 (names only with evidence, no references or numbers not given, no quotation marks in AI text, no claims about teachers in general, AI share
 at most 60%). The critic reads the study with the quotations filled in. The validator shape `themed` files each quoted passage under the
-first verse it covers in its own section. ET0 is the hand-written stand-in (no model call).
+first verse it covers in its own section, and V17 counts teachers per section of the study (themed_set.py; the John 3 builder
+is left as it was when ET was approved). ET0 is the hand-written stand-in (no model call).
 
 Other passages (Nov 28): `themed_set.py prepare UNIT` makes a study set folder `pool/studies/<slug>/` for an approved unit in
 `library/units.json` (diagnostic report and its public copy, Rabbi Road and Over the Hill pools, `study-set.json`, an empty approvals

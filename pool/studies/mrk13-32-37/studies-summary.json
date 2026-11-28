@@ -1,1 +1,19 @@
-{}
+{
+ "ET": {
+  "title": "Awake Until He Comes",
+  "validator": true,
+  "rejections": [],
+  "checks": [],
+  "stats": {
+   "ai_chars": 3558,
+   "teacher_chars": 3325,
+   "ai_share": 51,
+   "teachers": 4,
+   "quotations": 6
+  },
+  "ai_share": "51%",
+  "tamper": "13/13",
+  "frame": "frame_v2",
+  "status": "pending"
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "renderer": "study_themed_v1",
+ "full": {
+  "model": "claude-sonnet-5-5",
+  "built": "2026-11-28T14:36:31Z",
+  "title": "Wake Up, Get Dressed, Walk Out: Putting On the Lord Jesus",
+  "opening": {
+   "text": "Picture the dark hour just before sunrise. The room is still, but a thin gray light is creeping in, and you know the day is about to begin. This short passage in Romans lives in that moment. It tells us it is already time to wake up, because salvation is nearer than when we first believed. Then it moves like a morning: throw off the old clothes of darkness, put on the armor of light, walk out properly into the day, and above all put on the Lord Jesus Christ. For a new believer this is a plain map for how to begin each day, and a whole life, with Christ.",
+   "evidence": [
+    "ROM.13.11",
+    "ROM.13.12",
+    "ROM.13.13",
+    "ROM.13.14"
+   ]
+  },
+  "sections": [
+   {
+    "heading": "It Is Time to Wake Up",
+    "verses": [
+     "11"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The passage opens with a nudge. We are told to do this knowing the time: it is already time to awaken out of sleep, for salvation is nearer now than when we first believed. Notice that the call comes with a reason. The clock matters. Matthew Henry takes up those words, knowing the time, and asks us to look at what hour it is in our own lives.",
+      "evidence": [
+       "ROM.13.11",
+       "MHC13.11.04"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "MHC13.11.04",
+      "teacher": "Matthew Henry",
+      "work": "Matthew Henry's Commentary on the Whole Bible",
+      "text": "\"The time we are cast into: *Knowing the time.* Consider what time of day it is with us, and you will see it is high time to awake. It is gospel time, it is the accepted time, it is working time; it is a time when more is expected than was in the times of that ignorance which God winked at, when people sat in darkness.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "Henry's point is that the hour we live in calls for more than drifting along. John Wesley adds a gentle picture of how this feels from the inside. For him the waking comes with faith itself, and the rest of the day follows from it.",
+      "evidence": [
+       "ROM.13.11",
+       "MHC13.11.04",
+       "WES13.11.02"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "WES13.11.02",
+      "teacher": "John Wesley",
+      "work": "Explanatory Notes upon the New Testament",
+      "text": "The day dawns when we receive faith, and then sleep\ngives place. Then it is time to rise, to arm, to walk, to work, lest sleep steal upon us again. Final\nsalvation, glory, is nearer to us now, than when we first believed - It is continually advancing, flying\nforward upon the swiftest wings of time. And that which remains between the present hour and\neternity is comparatively but a moment.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "If you are new in the faith, this is good news before it is a command. Every day you are a day closer to the salvation you trusted. So the sleepy habits of the old life can be let go, because the morning is coming.",
+      "evidence": [
+       "ROM.13.11"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Out of the Night Clothes, Into the Armor of Light",
+    "verses": [
+     "12"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The verse goes on: the night is far gone and the day is near, so throw off the deeds of darkness and put on the armor of light. John Gill hears a morning scene in these words. He pictures someone throwing off the bed covers and putting on proper clothes for the day.",
+      "evidence": [
+       "ROM.13.12",
+       "GIL13.12.04"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "GIL13.12.04",
+      "teacher": "John Gill",
+      "work": "An Exposition of the Old and New Testament",
+      "text": "let us therefore cast off the works of darkness; as the apostle had made use of the metaphors of night and day, and of sleep, and awaking out of sleep, and rising in the morning to business, so he continues the same; and here alludes to persons throwing off their bed clothes, and covering of the night, and putting on proper raiment for the day.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "If morning is coming, we should start acting like morning people. Now the word armor might make us tense. Chrysostom answers that worry directly. He wants us to see what kind of armor this is.",
+      "evidence": [
+       "ROM.13.12",
+       "CHR13.12.1.04"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CHR13.12.1.04",
+      "teacher": "John Chrysostom",
+      "work": "Homily on Romans 24",
+      "text": "Yes, for the day is calling us to battle-array, and to the fight. Yet fear not at hearing of array and arms. For in the case of the visible suit of armor, to put it on is a heavy and abhorred task. But here it is desirable, and worth being prayed for. For it is of Light the arms are! Hence they will set thee forth brighter than the sunbeam, and giving out a great glistening, and they place thee in security: for they are arms, and glittering do they make thee: for arms of light are they!",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "So the old deeds come off like clothes we have outgrown, and what goes on in their place is light itself. It protects us, and it is good to wear.",
+      "evidence": [
+       "ROM.13.12"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Walk Like It Is Already Day",
+    "verses": [
+     "13"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "Once we are up and dressed, we walk. The verse names what does not belong in daylight: wild partying and drunkenness, sexual immorality and lustful acts, strife and jealousy. Albert Barnes explains what it means to walk as in the day. It means living as though everything we do is out in the open.",
+      "evidence": [
+       "ROM.13.13",
+       "BAR13.13.02"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "BAR13.13.02",
+      "teacher": "Albert Barnes",
+      "work": "Notes on the New Testament",
+      "text": "As in the day. As if all our actions were seen and known. Men by day, or in open light, live decently; their foul and wicked deeds are done in the night. The apostle exhorts Christians to live as if all their conduct were seen, and they had nothing which they wished to conceal.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "That is a searching test, and a freeing one. Chrysostom reads the first pair of sins with care, and he is clear about what he does and does not mean.",
+      "evidence": [
+       "ROM.13.13",
+       "CHR13.13.1.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CHR13.13.1.01",
+      "teacher": "John Chrysostom",
+      "work": "Homily on Romans 24",
+      "text": "\"Not in rioting and drunkenness.\" Not that he would forbid drinking, but the doing it immoderately; not the enjoying of wine, but doing it to excess.",
+      "lead": "no",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "The target is excess, not the ordinary good things of life. And the light we walk in reaches behind closed doors too, so we do not live well only when someone is watching.",
+      "evidence": [
+       "ROM.13.13"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Put On the Lord Jesus",
+    "verses": [
+     "14"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "Now comes the center of the whole passage: put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts. After a list of things to avoid, we are handed a person to wear. John Gill hears the picture of a man dressing himself when he rises in the morning.",
+      "evidence": [
+       "ROM.13.14",
+       "GIL13.14.02"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "GIL13.14.02",
+      "teacher": "John Gill",
+      "work": "An Exposition of the Old and New Testament",
+      "text": "As a man puts on his clothes when he rises in the morning: the righteousness of Christ is compared to a garment, it is the best robe, it is fine linen, clean and white, and change of raiment; which being put on by the Father's gracious act of imputation, covers the sins and deformities of his people, defends them from divine justice, secures them from wrath to come, and renders them beautiful and acceptable in his sight: which righteousness being revealed from faith to faith, is received by faith, and made use of as a proper dress to appear in before God; and may be daily said to be put on by the believer, as often as he makes use of it, and pleads it with God as his justifying righteousness, which should be continually: moreover, to put on Christ, and which indeed seems to be the true sense of the phrase here, is not only to exercise faith on him as the Lord our righteousness, and to make a profession of his name, but to imitate him in the exercise of grace and discharge of duty; to walk as he walked, and as we have him for an example, in love, meekness, patience, humility, and holiness:",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "Gill reaches for the image of a garment to speak of Christ and of imitating him. Lesser coverings leave us shivering, and Christ is what we are meant to wear. The second half of the verse then speaks to our bodily needs and wants. John Calvin gives the guard rail.",
+      "evidence": [
+       "ROM.13.14",
+       "GIL13.14.02",
+       "CAL13.14.04"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CAL13.14.04",
+      "teacher": "John Calvin",
+      "work": "Calvin commentary ROM",
+      "text": "Paul, setting a bridle on our desires, reminds us, that the cause of all intemperance is, that no one is content with a moderate or lawful use of things: he has therefore laid down this rule, — that we are to provide for the wants of our flesh, but not to indulge its lusts. It is in this way that we shall use this world without abusing it.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "Caring for the body is not the problem. What we refuse is feeding its lusts and making plans for them. Each morning we choose again what we put on first.",
+      "evidence": [
+       "ROM.13.14"
+      ]
+     }
+    ]
+   }
+  ],
+  "road": {
+   "ref": "Ephesians 4:24",
+   "votes": "63",
+   "scripture": "and put on the new man, who in the likeness of God has been created in righteousness and holiness of truth.",
+   "text": "Follow the word about putting on to another verse. It speaks of putting on the new man, created in the likeness of God in righteousness and holiness of truth. A straight reading of our passage might leave us picturing a coat thrown over the same old person. This verse deepens the picture. What we put on is not a costume, because it comes from something God has made. It is created, the verse says, in the likeness of God, so the life we wear in the day has its source in God's making and not only in our own effort. Matthew Henry helps us see what is meant. Read his words, then come back to the morning in Romans, where we wake, undress the darkness, and walk out wearing Christ.",
+   "evidence": [
+    "EPH.4.24",
+    "ROM.13.12",
+    "ROM.13.14",
+    "MHC4.24.01",
+    "MHC4.24.03"
+   ],
+   "prompt": "What is one habit from the night you still reach for each day, and what would it look like this week to put on Christ in its place?",
+   "quotes": [
+    {
+     "id": "MHC4.24.01",
+     "teacher": "Matthew Henry",
+     "work": "Matthew Henry's Commentary on the Whole Bible",
+     "text": "\"*Be renewed in the spirit of your mind* (Eph 4:23); that is, use the proper and prescribed means in order to have the mind, which is a spirit, renewed more and more.\" *And that you put on the new man,* Eph 4:24. By the new man is meant the new nature, the new creature, which is actuated by a new principle, even regenerating grace, enabling a man to lead a new life, that life of righteousness and holiness which Christianity requires."
+    },
+    {
+     "id": "MHC4.24.03",
+     "teacher": "Matthew Henry",
+     "work": "Matthew Henry's Commentary on the Whole Bible",
+     "text": "*In righteousness* towards men, including all the duties of the second table; *and in holiness* towards God, signifying a sincere obedience to the commands of the first table; *true holiness* in opposition to the outward and ceremonial holiness of the Jews. We are said to put on this new man when, in the use of all God's appointed means, we are endeavouring after this divine nature, this new creature. This is the more general exhortation to purity and holiness of heart and life."
+    }
+   ]
+  },
+  "hill": {
+   "ref": "2 Corinthians 5:17",
+   "votes": "36",
+   "scripture": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+   "text": "Where does this wardrobe change finally lead? The next stop is a short, bright statement about anyone who is in Christ: a new creation, with the old things passed away and all things become new. It is a good verse to carry while you are learning to dress for the day.",
+   "evidence": [
+    "2CO.5.17"
+   ]
+  },
+  "sources": [
+   "Albert Barnes, Notes on the New Testament (public domain)",
+   "John Calvin, Calvin commentary ROM (public domain)",
+   "John Chrysostom, Homily on Romans 24 (public domain); NPNF translation, checked against the CCEL text",
+   "John Gill, An Exposition of the Old and New Testament (public domain)",
+   "John Wesley, Explanatory Notes upon the New Testament (public domain)",
+   "Matthew Henry, Matthew Henry's Commentary on the Whole Bible (public domain)",
+   "Scripture: World English Bible (public domain)",
+   "Cross references: OpenBible.info (CC BY)"
+  ]
+ },
+ "study": {
+  "key": "ET",
+  "title": "Wake Up, Get Dressed, Walk Out: Putting On the Lord Jesus",
+  "shape": "themed",
+  "place": "Romans 13"
+ },
+ "scripture": {
+  "11": "Do this, knowing the time, that it is already time for you to awaken out of sleep, for salvation is now nearer to us than when we first believed.",
+  "12": "The night is far gone, and the day is near. Let’s therefore throw off the deeds of darkness, and let’s put on the armor of light.",
+  "13": "Let’s walk properly, as in the day; not in reveling and drunkenness, not in sexual promiscuity and lustful acts, and not in strife and jealousy.",
+  "14": "But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts."
+ },
+ "verse_questions": {},
+ "summaries": {},
+ "headings": {},
+ "labels": {
+  "page_title": "Rabbit study {key}: {title} ({scope})",
+  "study_heading": "Study {key}: {title}",
+  "verse_heading": "{place}:{verse}",
+  "focus": "Rabbit's own focus:",
+  "take": "Rabbit's own take:",
+  "verse_question": "Rabbit's question:",
+  "study_question": "Rabbit's question for this study:",
+  "closing": "Rabbit's take-away:",
+  "closing_short": "Rabbit's closing reflection:",
+  "ai_heading": "Heading by AI",
+  "ai_summary": "Modern language, by AI",
+  "own_words": "{teacher} in his own words",
+  "covers": "(this note covers {first}-{last})",
+  "gill_footnote": "Gill's footnote for this quotation:",
+  "ibid": "{raw} (the same work: {work})",
+  "jewish_source": "A later Jewish writing that Gill cites; not a statement of what people believed in Jesus's day.",
+  "roles": {
+   "overview": "Overview",
+   "meaning": "What it means",
+   "word": "The word",
+   "doctrine": "The teaching",
+   "tension": "Where teachers differ",
+   "context": "Background",
+   "application": "Living it",
+   "warning": "A warning"
+  },
+  "teacher_names": {
+   "matthew-henry": "Matthew Henry",
+   "john-calvin": "John Calvin",
+   "john-gill": "John Gill",
+   "jamieson-fausset-brown": "Jamieson, Fausset & Brown",
+   "augustine": "Augustine",
+   "chrysostom": "John Chrysostom",
+   "cyril": "Cyril of Alexandria",
+   "barnes": "Albert Barnes",
+   "wesley": "John Wesley"
+  },
+  "ai_text": "Written by AI",
+  "opening": "Opening",
+  "road_heading": "🕍 Rabbi Road",
+  "road_line": "Returning by way of {ref}:",
+  "hill_heading": "🐇 What's Over the Hill",
+  "prompt": "💬",
+  "rabbit_note": "Rabbit's note:",
+  "road_votes": "(chosen by code: the top cross-reference for this passage at OpenBible.info, {votes} votes)",
+  "hill_votes": "(chosen by code: one hop on from {road}, {votes} votes)",
+  "sources_heading": "Sources consulted",
+  "ellipsis": "…",
+  "whole_passage": "Read the whole passage from {teacher}",
+  "scripture_ref": "{place}:{verse}"
+ },
+ "note": "Scripture and public-domain commentary, with a narrative written by AI.",
+ "credits": "RabbiRabbit weaves these sources together. Check every quotation against your own Bible and commentaries before teaching.",
+ "stats_line": "8 quotations from 6 teachers; validator and themed-study checks passed."
+}

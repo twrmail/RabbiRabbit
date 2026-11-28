@@ -141,6 +141,23 @@
        "JHN.3.16",
        "JHN.3.18"
       ]
+     },
+     {
+      "kind": "text",
+      "text": "John Calvin also looks closely at the wording of this verse and what it promises believers.",
+      "evidence": [
+       "JHN.3.18",
+       "CAL3.18.02"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CAL3.18.02",
+      "teacher": "John Calvin",
+      "work": "Calvin commentary JHN",
+      "text": "The present tense — is not condemned — is here used instead of the future tense — shall not be condemned — according to the custom of the Hebrew language; for he means that believers are safe from the fear of condemnation.",
+      "lead": "no",
+      "tail": "yes"
      }
     ]
    }
@@ -253,5 +270,5 @@
  },
  "note": "Scripture and public-domain commentary, with a narrative written by AI.",
  "credits": "RabbiRabbit weaves these sources together. Check every quotation against your own Bible and commentaries before teaching.",
- "stats_line": "6 quotations from 5 teachers; validator and themed-study checks passed."
+ "stats_line": "7 quotations from 5 teachers; validator and themed-study checks passed."
 }

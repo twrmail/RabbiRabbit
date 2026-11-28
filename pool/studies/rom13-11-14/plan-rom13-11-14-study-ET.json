@@ -1,0 +1,46 @@
+{
+ "scope": "Romans 13:11-14",
+ "edition": "WEB",
+ "verses": {
+  "11": [
+   {
+    "id": "MHC13.11.04",
+    "role": "meaning"
+   },
+   {
+    "id": "WES13.11.02",
+    "role": "meaning"
+   }
+  ],
+  "12": [
+   {
+    "id": "GIL13.12.04",
+    "role": "meaning"
+   },
+   {
+    "id": "CHR13.12.1.04",
+    "role": "meaning"
+   }
+  ],
+  "13": [
+   {
+    "id": "BAR13.13.02",
+    "role": "meaning"
+   },
+   {
+    "id": "CHR13.13.1.01",
+    "role": "meaning"
+   }
+  ],
+  "14": [
+   {
+    "id": "GIL13.14.02",
+    "role": "meaning"
+   },
+   {
+    "id": "CAL13.14.04",
+    "role": "meaning"
+   }
+  ]
+ }
+}

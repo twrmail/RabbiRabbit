@@ -1,0 +1,181 @@
+{
+ "schema": "study_themed_v1",
+ "model": "claude-sonnet-5-5",
+ "built": "2026-11-28T14:38:52Z",
+ "destinations": {
+  "road": "Acts 1:7",
+  "hill": "Matthew 24:36"
+ },
+ "profile": "free",
+ "study": {
+  "title": "Awake Until He Comes",
+  "opening": {
+   "text": "Waiting is hard when nobody tells you the hour. A child waits for a parent to come home and keeps glancing at the window. This short passage in Mark is about a day no one can name, and what to do while we wait. The verses tell us the timing is kept from everyone but the Father. They then call us to stay alert, to do the work we have been given, and not to be found asleep. For a new believer this is a steadying word: you are not asked to work out the date, only to be ready.",
+   "evidence": [
+    "MRK.13.32",
+    "MRK.13.33",
+    "MRK.13.34",
+    "MRK.13.35",
+    "MRK.13.36",
+    "MRK.13.37"
+   ]
+  },
+  "sections": [
+   {
+    "heading": "A Day Kept in the Father's Hands",
+    "verses": [
+     32
+    ],
+    "flow": [
+     {
+      "text": "The passage opens with a firm limit. Of that day or that hour no one knows, not the angels in heaven, not the Son, but only the Father. That can feel unsettling, as if a door has been shut in our faces. Augustine, in his comments on one of the Psalms, finds a kindness in the closed door.",
+      "evidence": [
+       "MRK.13.32",
+       "AUG13.32.5.01"
+      ]
+     },
+     {
+      "quote": "AUG13.32.5.01",
+      "from": 0,
+      "to": 1
+     },
+     {
+      "text": "So Augustine sees the hidden day as useful. It keeps the heart leaning forward, sure the day is coming and never sure of the hour. John Wesley turns to the harder phrase, neither the Son, and gives his own reading of it in his notes.",
+      "evidence": [
+       "MRK.13.32",
+       "AUG13.32.5.01",
+       "WES13.32.01"
+      ]
+     },
+     {
+      "quote": "WES13.32.01",
+      "from": 2,
+      "to": 3
+     },
+     {
+      "text": "Whatever questions this verse raises, its plain effect is to close the calendar. The day belongs to the Father. What is left to us is the next verse, and it is something to do.",
+      "evidence": [
+       "MRK.13.32",
+       "MRK.13.33"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Left in Charge of the House",
+    "verses": [
+     33,
+     34
+    ],
+    "flow": [
+     {
+      "text": "Right after the limit comes the instruction: watch, keep alert, and pray, because you do not know when the time is. Matthew Henry reads the secrecy and the command together, as one thing.",
+      "evidence": [
+       "MRK.13.33",
+       "MHC13.33.01"
+      ]
+     },
+     {
+      "quote": "MHC13.33.01",
+      "from": 1,
+      "to": 2
+     },
+     {
+      "text": "Then comes a picture. A man goes abroad, leaves his house, gives his servants authority, assigns each one a job, and tells the doorkeeper to keep watch. Nobody in that house is left with nothing to do. Albert Barnes hears in this a Lord who has gone away and left his household in the care of his servants.",
+      "evidence": [
+       "MRK.13.34",
+       "BAR13.34.01"
+      ]
+     },
+     {
+      "quote": "BAR13.34.01",
+      "from": 3,
+      "to": 4
+     },
+     {
+      "text": "Watching, then, is not staring at the sky. It is faithful work at an assigned post, with an eye on the road.",
+      "evidence": [
+       "MRK.13.34",
+       "MRK.13.33"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Not Found Sleeping",
+    "verses": [
+     35,
+     36,
+     37
+    ],
+    "flow": [
+     {
+      "text": "The picture ends with a warning. The lord of the house may come at evening, at midnight, when the rooster crows, or in the morning, and he must not find his servants sleeping. Henry names what sleeping looks like in practice: carelessness and ease, and forgetting both the work and the one who is coming.",
+      "evidence": [
+       "MRK.13.35",
+       "MRK.13.36",
+       "MHC13.35-37.03"
+      ]
+     },
+     {
+      "quote": "MHC13.35-37.03",
+      "from": 1,
+      "to": 2
+     },
+     {
+      "text": "The last verse widens the circle: what is said to some is said to all. Albert Barnes takes that word all and presses it onto each reader's own life, since none of us knows the time of our own death.",
+      "evidence": [
+       "MRK.13.37",
+       "BAR13.37.01"
+      ]
+     },
+     {
+      "quote": "BAR13.37.01",
+      "from": 1,
+      "to": 5
+     },
+     {
+      "text": "That includes you, and it includes me. Staying awake means living today as people who expect to answer to their Lord, doing what he has put in our hands, with hearts turned toward him.",
+      "evidence": [
+       "MRK.13.37",
+       "MRK.13.36"
+      ]
+     }
+    ]
+   }
+  ],
+  "rabbi_road": {
+   "text": "Acts 1:7 gives us another look at this same silence. It says it isn't for you to know times or seasons, which the Father has set within his own authority. Mark tells us that only the Father knows the day. Acts tells us why that knowledge is not ours to chase: it sits within the Father's own authority. Matthew Henry reads this as a caution for the church in all ages, and John Gill calls curious digging into such matters vain. So the not knowing in Mark is not a gap that someone must fill by clever counting. It is a boundary set by the Father himself. We can stop straining at the hidden things and give ourselves to the watching and working that Mark puts in our hands.",
+   "evidence": [
+    "ACT.1.7",
+    "MRK.13.32",
+    "MRK.13.33",
+    "MHC1.7.03",
+    "GIL1.7.04"
+   ],
+   "quote": [
+    "MHC1.7.03",
+    "GIL1.7.04"
+   ],
+   "prompt": "Where do you spend more energy: wondering about things God has kept hidden, or doing the work he has put in your hands today?"
+  },
+  "over_the_hill": {
+   "text": "Next we step into Matthew's telling of this same truth about that day and hour, where the angels are named again and the Father stands alone as the one who knows. Come and see how the words land there.",
+   "evidence": [
+    "MAT.24.36"
+   ]
+  }
+ },
+ "critic": {
+  "model": "claude-sonnet-5-5",
+  "notes": [
+   {
+    "where": "sections[0].flow[0]",
+    "issue": "The text says Augustine is commenting \"on one of the Psalms\". The Augustine passage (AUG13.32.5.01) gives no source work, and nothing in it mentions a Psalm. This outside detail is not supported by the sources.",
+    "severity": "minor"
+   }
+  ],
+  "ok": true,
+  "raw": null
+ }
+}

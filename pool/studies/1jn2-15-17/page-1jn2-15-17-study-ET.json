@@ -1,0 +1,284 @@
+{
+ "renderer": "study_themed_v1",
+ "full": {
+  "model": "claude-sonnet-5-5",
+  "built": "2026-11-28T14:38:00Z",
+  "title": "Whose Love Fills the Heart? A Study of 1 John 2:15-17",
+  "opening": {
+   "text": "Every one of us loves something. The question is what, and how much room it takes up. These three verses open with a plain command not to love the world or the things in it. They give a reason: love for the world and the Father's love do not live in the same heart. They name three things the world offers, the lust of the flesh, the lust of the eyes, and the pride of life. Then they point to what lasts. The world is passing away, but the one who does God's will remains forever. For a new believer this is not a list of joys taken away. It is an invitation to put your heart where it will not be lost.",
+   "evidence": [
+    "1JN.2.15",
+    "1JN.2.16",
+    "1JN.2.17"
+   ]
+  },
+  "sections": [
+   {
+    "heading": "Clearing the Field for a Better Love",
+    "verses": [
+     "15"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The verse begins with a command and ends with a warning. Love not the world, and if anyone does, the Father's love is not in him. That sounds harsh until you picture it the way Augustine does. He describes a field that someone means to plant. Before any good seed goes in, the ground has to be cleared. Here is how he puts it.",
+      "evidence": [
+       "AUG2.15.1.02",
+       "1JN.2.15"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "AUG2.15.1.02",
+      "teacher": "Augustine",
+      "work": "Ten Homilies on 1 John 2",
+      "text": "He comes upon the hearts of men as a field that he would occupy: but in what state does he find it? If he finds a wood, he roots it up; if he finds the field cleared, he plants it. He would plant a tree there, charity. And what is the wood he would root up? Love of the world.",
+      "lead": "yes",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "So the command is not there to make you poorer. It makes room for something better to grow. Matthew Henry looks at the same warning and gives a reason from the heart itself.",
+      "evidence": [
+       "MHC2.15.03",
+       "1JN.2.15"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "MHC2.15.03",
+      "teacher": "Matthew Henry",
+      "work": "Matthew Henry's Commentary on the Whole Bible",
+      "text": "From the inconsistency of this love with the love of God: *If any man love the world, the love of the Father is not in him,* 1Jo 2:15. The heart of man is narrow, and cannot contain both loves. The world draws down the heart from God; and so the more the love of the world prevails the more the love of God dwindles and decays.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "A heart has only so much room. Think of a week in which everything you wanted was something you could buy, watch, or win. You would not have to decide against God. The wanting would simply leave no space for him. That is why the passage speaks so firmly about where the heart is set.",
+      "evidence": [
+       "1JN.2.15",
+       "MHC2.15.03"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Three Doors the World Comes Through",
+    "verses": [
+     "16"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The next verse does not leave the world vague. It names three things: the lust of the flesh, the lust of the eyes, and the pride of life. It says none of them is the Father's, but all belong to the world. John Wesley puts a plain meaning on each one.",
+      "evidence": [
+       "WES2.16.01",
+       "1JN.2.16"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "WES2.16.01",
+      "teacher": "John Wesley",
+      "work": "Explanatory Notes upon the New Testament",
+      "text": "The desire of the flesh - Of the pleasure of the outward senses, whether of the taste, smell,\nor touch. The desire of the eye - Of the pleasures of imagination, to which the eye chiefly is\nsubservient; of that internal sense whereby we relish whatever is grand, new, or beautiful. The pride\nof life - All that pomp in clothes, houses, furniture, equipage, manner of living, which generally\nprocure honour from the bulk of mankind, and so gratify pride and vanity.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "These reach us in ordinary ways: a craving for comfort, a longing for what we see in someone else's hands, a wish to be admired. Albert Barnes shows how plain the first of these is.",
+      "evidence": [
+       "BAR2.16.03",
+       "1JN.2.16"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "BAR2.16.03",
+      "teacher": "Albert Barnes",
+      "work": "Notes on the New Testament",
+      "text": "The phrase, \"the lust of the flesh,\" here denotes that which pampers the appetites, or all that is connected with the indulgence of the mere animal propensities. A large part of the world lives for little more than this. This is the lowest form of worldly indulgence; those which are immediately specified being of a higher order, though still merely worldly.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "The verse says none of this comes from the Father. We are not meant to feel guilty for being human. We are meant to notice where such wants come from, and to refuse to let them rule us.",
+      "evidence": [
+       "1JN.2.16",
+       "MHC2.16.05"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What Fades and What Remains",
+    "verses": [
+     "17"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The last verse gives the reason that holds the rest together. The world is passing away along with its lusts, but the one who does God's will remains forever. Matthew Henry points to how quickly the things we chase begin to wither.",
+      "evidence": [
+       "MHC2.17.01",
+       "1JN.2.17"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "MHC2.17.01",
+      "teacher": "Matthew Henry",
+      "work": "Matthew Henry's Commentary on the Whole Bible",
+      "text": "The things of the world are fading and dying apace. The lust itself and the pleasure of it wither and decay; desire itself will ere long fail and cease, Ec 12:5. And what has become of all the pomp and pleasure of all those who now lie mouldering in the grave?",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "That is a sobering picture, but the verse does not end there. John Calvin helps us see what is being set against all that fading. He also answers the worry any honest beginner will have: what if I do not do God's will perfectly?",
+      "evidence": [
+       "CAL2.17.02",
+       "1JN.2.17"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CAL2.17.02",
+      "teacher": "John Calvin",
+      "work": "Commentary on the First Epistle of John",
+      "text": "The meaning is, that what is most precious in the world and deemed especially desirable, is nothing but a shadowy phantom. By saying that they who do the will of God shall abide for ever , or perpetually , he means that they who seek God shall be perpetually blessed. Were any one to object and say, that no one doeth what God commands, the obvious answer is, that what is spoken of here is not the perfect keeping of the law, but the obedience of faith, which, however imperfect it may be, is yet approved by God.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "So the choice is not between a gray life and a bright one. It is between a love that fades and a love that stays. You are invited to put your weight on what lasts.",
+      "evidence": [
+       "1JN.2.17",
+       "CAL2.17.02"
+      ]
+     }
+    ]
+   }
+  ],
+  "road": {
+   "ref": "James 4:4",
+   "votes": "145",
+   "scripture": "You adulterers and adulteresses, don’t you know that friendship with the world is hostility toward God? Whoever therefore wants to be a friend of the world makes himself an enemy of God.",
+   "text": "Turn now to James 4:4, which uses a sharper picture: friendship with the world is hostility toward God, and anyone who wants to be the world's friend makes himself God's enemy. A straight reading of our three verses might leave us thinking only of habits and things to avoid. James shows that the issue is loyalty. Matthew Henry reads this verse as a picture of unfaithfulness, where giving our best affection to the world is like forsaking the one we are devoted to. That makes sense of the earlier warning that the Father's love is not in the one who loves the world. The heart is not neutral ground. It is given somewhere. Come back to the study verses with this in mind, and the command not to love the world reads less like a rule and more like a call to stay faithful to the Father.",
+   "evidence": [
+    "JAS.4.4",
+    "1JN.2.15",
+    "1JN.2.16",
+    "1JN.2.17",
+    "MHC4.4.01",
+    "MHC4.4.02"
+   ],
+   "prompt": "Where does your best affection tend to go in an ordinary week, and what would it look like to give it back to the Father?",
+   "quotes": [
+    {
+     "id": "MHC4.4.01",
+     "teacher": "Matthew Henry",
+     "work": "Matthew Henry's Commentary on the Whole Bible",
+     "text": "II. We have fair warning to avoid all criminal friendships with this world: *You adulterers and adulteresses, know you not that the friendship of the world is enmity with God?* Jam 4:4. Worldly people are here called adulterers and adulteresses, because of their perfidiousness of God, while they give their best affections to the world. Covetousness is elsewhere called idolatry, and it is here called adultery; it is a forsaking of him to whom we are devoted and espoused, to cleave to other things; there is this brand put upon worldly-mindedness—that it is enmity to God."
+    },
+    {
+     "id": "MHC4.4.02",
+     "teacher": "Matthew Henry",
+     "work": "Matthew Henry's Commentary on the Whole Bible",
+     "text": "A man may have a competent portion of the good things of this life, and yet may keep himself in the love of God; but he who sets his heart upon the world, who places his happiness in it, and will conform himself to it, and do any thing rather than lose its friendship, he is an enemy to God; it is constructive treason and rebellion against God to set the world upon his throne in our hearts. *Whosoever therefore is the friend of the world is the enemy of God.*"
+    }
+   ]
+  },
+  "hill": {
+   "ref": "Romans 8:7",
+   "votes": "67",
+   "scripture": "because the mind of the flesh is hostile toward God, for it is not subject to God’s law, neither indeed can it be.",
+   "text": "Next we travel to Romans 8:7, which speaks of a mind that is hostile toward God and is not subject to his law. If this week's verses show what the heart can be drawn toward, that verse looks at the mind behind the drawing. Come along and see what it adds.",
+   "evidence": [
+    "ROM.8.7"
+   ]
+  },
+  "sources": [
+   "Albert Barnes, Notes on the New Testament (public domain)",
+   "Augustine, Ten Homilies on 1 John 2 (public domain); NPNF translation, checked against the CCEL text",
+   "John Calvin, Commentary on the First Epistle of John (public domain)",
+   "John Wesley, Explanatory Notes upon the New Testament (public domain)",
+   "Matthew Henry, Matthew Henry's Commentary on the Whole Bible (public domain)",
+   "Scripture: World English Bible (public domain)",
+   "Cross references: OpenBible.info (CC BY)"
+  ]
+ },
+ "study": {
+  "key": "ET",
+  "title": "Whose Love Fills the Heart? A Study of 1 John 2:15-17",
+  "shape": "themed",
+  "place": "1 John 2"
+ },
+ "scripture": {
+  "15": "Don’t love the world or the things that are in the world. If anyone loves the world, the Father’s love isn’t in him.",
+  "16": "For all that is in the world—the lust of the flesh, the lust of the eyes, and the pride of life—isn’t the Father’s, but is the world’s.",
+  "17": "The world is passing away with its lusts, but he who does God’s will remains forever."
+ },
+ "verse_questions": {},
+ "summaries": {},
+ "headings": {},
+ "labels": {
+  "page_title": "Rabbit study {key}: {title} ({scope})",
+  "study_heading": "Study {key}: {title}",
+  "verse_heading": "{place}:{verse}",
+  "focus": "Rabbit's own focus:",
+  "take": "Rabbit's own take:",
+  "verse_question": "Rabbit's question:",
+  "study_question": "Rabbit's question for this study:",
+  "closing": "Rabbit's take-away:",
+  "closing_short": "Rabbit's closing reflection:",
+  "ai_heading": "Heading by AI",
+  "ai_summary": "Modern language, by AI",
+  "own_words": "{teacher} in his own words",
+  "covers": "(this note covers {first}-{last})",
+  "gill_footnote": "Gill's footnote for this quotation:",
+  "ibid": "{raw} (the same work: {work})",
+  "jewish_source": "A later Jewish writing that Gill cites; not a statement of what people believed in Jesus's day.",
+  "roles": {
+   "overview": "Overview",
+   "meaning": "What it means",
+   "word": "The word",
+   "doctrine": "The teaching",
+   "tension": "Where teachers differ",
+   "context": "Background",
+   "application": "Living it",
+   "warning": "A warning"
+  },
+  "teacher_names": {
+   "matthew-henry": "Matthew Henry",
+   "john-calvin": "John Calvin",
+   "john-gill": "John Gill",
+   "jamieson-fausset-brown": "Jamieson, Fausset & Brown",
+   "augustine": "Augustine",
+   "chrysostom": "John Chrysostom",
+   "cyril": "Cyril of Alexandria",
+   "barnes": "Albert Barnes",
+   "wesley": "John Wesley"
+  },
+  "ai_text": "Written by AI",
+  "opening": "Opening",
+  "road_heading": "🕍 Rabbi Road",
+  "road_line": "Returning by way of {ref}:",
+  "hill_heading": "🐇 What's Over the Hill",
+  "prompt": "💬",
+  "rabbit_note": "Rabbit's note:",
+  "road_votes": "(chosen by code: the top cross-reference for this passage at OpenBible.info, {votes} votes)",
+  "hill_votes": "(chosen by code: one hop on from {road}, {votes} votes)",
+  "sources_heading": "Sources consulted",
+  "ellipsis": "…",
+  "whole_passage": "Read the whole passage from {teacher}",
+  "scripture_ref": "{place}:{verse}"
+ },
+ "note": "Scripture and public-domain commentary, with a narrative written by AI.",
+ "credits": "RabbiRabbit weaves these sources together. Check every quotation against your own Bible and commentaries before teaching.",
+ "stats_line": "6 quotations from 5 teachers; validator and themed-study checks passed."
+}
