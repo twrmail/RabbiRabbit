@@ -287,8 +287,8 @@
   "title": "Loved, Sent, Believed",
   "ok": true,
   "stats": {
-   "picked": 6,
-   "chars": 2650,
+   "picked": 7,
+   "chars": 3164,
    "budget": 40000,
    "build": "public",
    "rules_failed": []
@@ -301,21 +301,16 @@
     "verse 17: 2 teacher_key(s) picked, 8 offered by the pool (warning below 3)"
    ],
    [
-    "one teacher",
-    18,
-    "verse 18 is served by one teacher_key (jamieson-fausset-brown)"
-   ],
-   [
     "fewer teachers than offered",
     18,
-    "verse 18: 1 teacher_key(s) picked, 8 offered by the pool (warning below 3)"
+    "verse 18: 2 teacher_key(s) picked, 8 offered by the pool (warning below 3)"
    ]
   ],
   "summary_check_failures": [],
   "frame_version": "frame_v2",
   "tamper_tests": "13/13",
   "ai_share": "35%",
-  "teacher_chars_printed": 2458
+  "teacher_chars_printed": 2680
  },
  "EW": {
   "title": "The Love That Gives (narrative, whole passages)",

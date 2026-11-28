@@ -10,7 +10,8 @@ Structure: title -> opening -> sections (heading, the section's verses, then nar
 -> Rabbi Road -> What's Over the Hill -> Sources consulted.
 
 Rails (check): every verse in exactly one section, in order; every quotation is a real passage on that section's verses, whole
-sentences, not too long, introduced by narrative that cites it and names its teacher; at least four teachers; no teacher quoted more
+sentences, not too long, introduced by narrative that cites it and names its teacher; every verse covered by some quotation (T8);
+each section with verses quotes at least two teachers (T9); at least four teachers; no teacher quoted more
 than twice; no quotation starts on a sentence that leans on the one before (But, For, Therefore...); no quotation marks in AI text (so a teacher's words cannot slip into the narrative unmarked); names only with evidence;
 no references or numbers not given; no claims about what teachers hold in general. Meaning (including who is speaking) is judged by
 the critic call and by Rabbit's review.
@@ -95,7 +96,7 @@ A quote prints sentences from..to (numbers as given, inclusive) of that passage.
 
 THE STUDY (the program prints it in this order):
 1. title and opening: draw the reader in, and say plainly what the passage is about.
-2. sections: as above. A quotation must come right after narrative that names its teacher and lists the passage in its evidence. Quote only passages on that section's verses (their covers list). Quote at least four different teachers, no teacher more than twice, at most 6 sentences per quotation.
+2. sections: as above. A quotation must come right after narrative that names its teacher and lists the passage in its evidence. Quote only passages on that section's verses (their covers list). Every verse must be covered by at least one quotation (a passage whose covers list includes it), and each section with verses must quote at least two different teachers. Quote at least four different teachers, no teacher more than twice, at most 6 sentences per quotation.
 3. rabbi_road: the program prints Returning by way of the destination reference, and its Scripture. Take the reader there and show what that verse reveals about the study passage that a straight reading would miss, then bring them back enriched. Draw on the destination Scripture, the study Scripture, and one or two of the destination teacher passages offered (list their ids in "quote"; the program prints them whole). "prompt" is one discussion question for the reader's own life.
 4. over_the_hill: the program prints the next destination reference and its Scripture. A short, inviting look ahead.
 
@@ -141,6 +142,10 @@ CRITIC = FS.CRITIC + "\nAlso flag narrative that misdescribes the quotation prin
 def _name_words(teacher):
     return [w for w in re.findall(r'[A-Z][a-z]+', teacher) if w not in ('John', 'Matthew', 'Albert')]
 
+def sections_as_movements(F_):
+    """A themed study draws its own sections, so V17 (two teachers) is checked per section, not per planned movement of the unit."""
+    return [[min(s['verses']), max(s['verses'])] for s in F_['sections'] if s.get('verses')]
+
 def check(F, M, teacher_names=S.TEACH):
     """Returns (problems, stats). Empty problems: the study may be built (PENDING Rabbit's approval)."""
     R = []
@@ -178,6 +183,7 @@ def check(F, M, teacher_names=S.TEACH):
         sec_ids = [it.get('quote') for it in flow if isinstance(it, dict) and it.get('quote') in C]
         txt(f'section {n} heading', s.get('heading'), [TOK[v] for v in vs if v in TOK] + sec_ids, allscope, scope_refs, LIMITS['heading'], title=True)
         if vs and not sec_ids: R.append(('T3', f'section {n}: no quotation'))
+        elif vs and len({C[i]['teacher_key'] for i in sec_ids}) < 2: R.append(('T9', f'section {n}: quotes {len({C[i]["teacher_key"] for i in sec_ids})} teacher; each section with verses quotes at least two'))
         prev = None
         for j, it in enumerate(flow, 1):
             where = f'section {n} item {j}'
@@ -200,6 +206,9 @@ def check(F, M, teacher_names=S.TEACH):
             elif 'text' in it: txt(where, it.get('text'), it.get('evidence'), allscope, scope_refs, LIMITS['text'])
             else: R.append(('F1', f'{where}: neither text nor quote'))
             prev = it
+    heard = {v for i in seen if i in C for v in C[i]['covers']}
+    for v in range(lo, hi + 1):
+        if v not in heard: R.append(('T8', f'verse {v}: no quotation covers it (every verse is heard through at least one teacher)'))
     if len(per_teacher) < MIN_TEACHERS: R.append(('T6', f'{len(per_teacher)} teachers quoted (at least {MIN_TEACHERS})'))
     for t, k in per_teacher.items():
         if k > MAX_PER_TEACHER: R.append(('T6', f'{S.TEACH[t]} quoted {k} times (at most {MAX_PER_TEACHER})'))

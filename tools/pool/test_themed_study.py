@@ -36,6 +36,8 @@ def main():
     case('T1', 'introduction does not cite the passage', lambda f: Fl(f, 0, 2).__setitem__('evidence', ['JHN.3.16']))
     case('T6', 'fewer than four teachers', lambda f: (S(f, 1)['flow'].__delitem__(slice(0, 2)), S(f, 2)['flow'].__delitem__(slice(0, 2)), S(f, 1)['flow'].insert(0, dict(text='Henry hears the question.', evidence=['MHC3.17.02']))))
     case('T6', 'one teacher three times', lambda f: S(f, 2)['flow'][0:2].__class__ and (S(f, 2)['flow'].__setitem__(0, dict(text='Matthew Henry turns to the believer.', evidence=['MHC3.18.01'])), S(f, 2)['flow'].__setitem__(1, dict(quote='MHC3.18.01', **{'from': 0, 'to': 0})), S(f, 2)['flow'].insert(0, dict(text='First, Jamieson, Fausset and Brown.', evidence=['JFB3.18.01'])), S(f, 2)['flow'].insert(1, dict(quote='JFB3.18.01', **{'from': 0, 'to': 0}))))
+    case('T8', 'a verse no quotation covers', lambda f: f.__setitem__('sections', [dict(S(f, 0), verses=[16, 17]), S(f, 2)]))
+    case('T9', 'a section quoting one teacher', lambda f: S(f, 2)['flow'].__delitem__(slice(3, 5)))
     case('T7', 'a quotation that starts mid-thought', lambda f: Fl(f, 1, 1).update({'from': 1, 'to': 3}))
     case('W8', 'a teacher quoted inside the narrative', lambda f: Fl(f, 0, 0).__setitem__('text', 'Matthew Henry says, "Behold, and wonder."'))
     case('W5', 'names a teacher not in evidence', lambda f: f['opening'].__setitem__('text', 'Calvin helps us read these verses slowly.'))

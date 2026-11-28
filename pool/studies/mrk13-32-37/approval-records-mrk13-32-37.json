@@ -1,1 +1,21 @@
-{}
+{
+ "ET": {
+  "approver": null,
+  "timestamp": null,
+  "status": "pending",
+  "fingerprints": {
+   "source": "3370c68bfd2958ecc067af97a1413546159fe41cb11d7241e03ca53dff6c23fb",
+   "pieces": "4b41370b624521afdfd054b544617b3538dbe17f8814e444be3b91fa05f82b1b",
+   "frame": "ab4c0ef6ffb8b5ba8912268631642055691c7958847f23d6d145db3c1db86372"
+  },
+  "frame_version": "frame_v2",
+  "build": "public",
+  "validator": {
+   "passed": true,
+   "build": "public"
+  },
+  "accepted_gaps": [],
+  "gaps_at_creation": [],
+  "note": "Mark 13:32-37 study ET, Awake Until He Comes"
+ }
+}

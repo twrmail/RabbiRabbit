@@ -5,9 +5,45 @@
   "1JN.2.15-17": {
    "title": "Do not love the world",
    "unit_status": "approved",
-   "studies": [],
+   "studies": [
+    {
+     "key": "ET",
+     "title": "Whose Love Fills the Heart? A Study of 1 John 2:15-17",
+     "shape": "themed",
+     "scope": "1 John 2:15-17",
+     "verses": [
+      15,
+      17
+     ],
+     "status": "pending",
+     "approver": null,
+     "approved_at": null,
+     "frame_version": "frame_v2",
+     "renderer": "study_themed_v1",
+     "fingerprints": {
+      "source": "22d5fe7f4439fcd9093c7af59e4b51dd5f2bf607c1dd27bc41d6beb440c71368",
+      "pieces": "4cfcfc461339389b08a24c3c06cd566a5357baca529e115d625f89c8cff8a0fb",
+      "frame": "7fa70d1cd23351f3d4c0c13c4dc962fbaed253a508abb942ea736b854905240d"
+     },
+     "report": "pool/studies/1jn2-15-17/diagnostic-1jn2-15-17-public.json",
+     "files": {
+      "plan": {
+       "path": "pool/studies/1jn2-15-17/plan-1jn2-15-17-study-ET.json",
+       "sha256": "89b0454899a6b88d502011d9756cc2afac2e83e79d2b60025159fa023e5c4363"
+      },
+      "page_content": {
+       "path": "pool/studies/1jn2-15-17/page-1jn2-15-17-study-ET.json",
+       "sha256": "84f7d565c3ead24bdd952663e89921c9e62cb8c343128510e438a69c0311ea15"
+      },
+      "page_html": {
+       "path": "pool/studies/1jn2-15-17/study-1jn2-15-17-ET.html",
+       "sha256": "3fee269da0e5775faf631ec5d5115c2b322b8fcaed63f6a4c0c1382d4135e51c"
+      }
+     }
+    }
+   ],
    "approved": 0,
-   "pending": 0
+   "pending": 1
   },
   "EPH.1.15-23": {
    "title": "Paul's thanksgiving and prayer",
@@ -281,22 +317,22 @@
      "renderer": "study_themed_v1",
      "fingerprints": {
       "source": "9ad9ac27181f5ccc957b5bb50ac3fed019d3fc17368e9838a40874cc6734e423",
-      "pieces": "9b2db89f858e19b6a13652c3782383306e96a98e062b32c30eb06cba516ea657",
-      "frame": "1e60d28f74fe82ecbd9f0ac014a66fd0b8c347daaeb169bd2784e62b85e4200f"
+      "pieces": "dba34da5b7ef127bfac0686724a30d4149abc083732c759b92565b3f46a9ee72",
+      "frame": "8e9845a42f6a2445fd9324e24a464865c3e4b3b510a385b564c235375828e617"
      },
      "report": "pool/studies/jhn3-16-21/diagnostic-jhn3-16-21-public.json",
      "files": {
       "plan": {
        "path": "pool/studies/jhn3-16-21/plan-jhn3-study-ET0.json",
-       "sha256": "4ef17cc48148fdfab0a0d713dffa86c522cba1add93aac32cff1f8ff5eb4773e"
+       "sha256": "2246d9702baa4dc1c14ef20135b6720352fbb5a0a10853b45cd11c8e25a7f389"
       },
       "page_content": {
        "path": "pool/studies/jhn3-16-21/page-jhn3-study-ET0.json",
-       "sha256": "14fbb25a7299b5e4bb609c2d797ce40a955b65b07f230239545e0e95d7da8691"
+       "sha256": "7763ae98d340be10cfbff0b3eea8e40b7eb7b0d9ef947678da7a57e321a02314"
       },
       "page_html": {
        "path": "pool/studies/jhn3-16-21/study-jhn3-ET0.html",
-       "sha256": "1b807ce6fb3d0f4853624c88a3692889348123c4e7ed6c053dbf6db2bd5ffe16"
+       "sha256": "9469e8eed961fd844a4edea6d2c606617d81b3c3ca3dad973d4145d65f2e843f"
       }
      }
     },
@@ -384,16 +420,88 @@
   "MRK.13.32-37": {
    "title": "Watch",
    "unit_status": "approved",
-   "studies": [],
+   "studies": [
+    {
+     "key": "ET",
+     "title": "Awake Until He Comes",
+     "shape": "themed",
+     "scope": "Mark 13:32-37",
+     "verses": [
+      32,
+      37
+     ],
+     "status": "pending",
+     "approver": null,
+     "approved_at": null,
+     "frame_version": "frame_v2",
+     "renderer": "study_themed_v1",
+     "fingerprints": {
+      "source": "3370c68bfd2958ecc067af97a1413546159fe41cb11d7241e03ca53dff6c23fb",
+      "pieces": "4b41370b624521afdfd054b544617b3538dbe17f8814e444be3b91fa05f82b1b",
+      "frame": "ab4c0ef6ffb8b5ba8912268631642055691c7958847f23d6d145db3c1db86372"
+     },
+     "report": "pool/studies/mrk13-32-37/diagnostic-mrk13-32-37-public.json",
+     "files": {
+      "plan": {
+       "path": "pool/studies/mrk13-32-37/plan-mrk13-32-37-study-ET.json",
+       "sha256": "dc0c2a4fb91c05e82bb2d6d9fb4aa5f62fb4d510a71d8d2fb39da587565d1324"
+      },
+      "page_content": {
+       "path": "pool/studies/mrk13-32-37/page-mrk13-32-37-study-ET.json",
+       "sha256": "1f06c494418c44885e97719c936a82394e3a61d3f74d234ab45ab2f4f1117c8d"
+      },
+      "page_html": {
+       "path": "pool/studies/mrk13-32-37/study-mrk13-32-37-ET.html",
+       "sha256": "0ab73d9ac463fbdddab7c1d6f8d37c201fa46620bbce720657045ee9435aa77b"
+      }
+     }
+    }
+   ],
    "approved": 0,
-   "pending": 0
+   "pending": 1
   },
   "ROM.13.11-14": {
    "title": "The night is far spent",
    "unit_status": "approved",
-   "studies": [],
+   "studies": [
+    {
+     "key": "ET",
+     "title": "Wake Up, Get Dressed, Walk Out: Putting On the Lord Jesus",
+     "shape": "themed",
+     "scope": "Romans 13:11-14",
+     "verses": [
+      11,
+      14
+     ],
+     "status": "pending",
+     "approver": null,
+     "approved_at": null,
+     "frame_version": "frame_v2",
+     "renderer": "study_themed_v1",
+     "fingerprints": {
+      "source": "e5a73a2a7599197bc3e68a0f3a045d3ce69a4c1a8aa42f6db895ce83d1a33c3b",
+      "pieces": "f29bfa4808f63e402281fe6d4f1426be786485283a1dec38c7cfce191954b38d",
+      "frame": "80addb4e0faa9a0c660a388bf52f2cf349fd587b2766ce3b51da74112a49653a"
+     },
+     "report": "pool/studies/rom13-11-14/diagnostic-rom13-11-14-public.json",
+     "files": {
+      "plan": {
+       "path": "pool/studies/rom13-11-14/plan-rom13-11-14-study-ET.json",
+       "sha256": "b9446f68dcfcad60fd6b6714693544ae47017dc5879df7ad3ba7beb14eef87d3"
+      },
+      "page_content": {
+       "path": "pool/studies/rom13-11-14/page-rom13-11-14-study-ET.json",
+       "sha256": "5ae9421ebbab2f932680559fb5271c18c4477a0ca613c040b949357d3c955339"
+      },
+      "page_html": {
+       "path": "pool/studies/rom13-11-14/study-rom13-11-14-ET.html",
+       "sha256": "22a2146a7dc5cba48d79055e33c76a13d03f8b3e6c0addfb705b5fd38e2845fd"
+      }
+     }
+    }
+   ],
    "approved": 0,
-   "pending": 0
+   "pending": 1
   }
  }
 }

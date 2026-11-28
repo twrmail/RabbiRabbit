@@ -1,1 +1,19 @@
-{}
+{
+ "ET": {
+  "title": "Wake Up, Get Dressed, Walk Out: Putting On the Lord Jesus",
+  "validator": true,
+  "rejections": [],
+  "checks": [],
+  "stats": {
+   "ai_chars": 4513,
+   "teacher_chars": 4341,
+   "ai_share": 50,
+   "teachers": 6,
+   "quotations": 8
+  },
+  "ai_share": "50%",
+  "tamper": "13/13",
+  "frame": "frame_v2",
+  "status": "pending"
+ }
+}

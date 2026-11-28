@@ -1,0 +1,40 @@
+{
+ "scope": "Mark 13:32-37",
+ "edition": "WEB",
+ "verses": {
+  "32": [
+   {
+    "id": "AUG13.32.5.01",
+    "role": "meaning"
+   },
+   {
+    "id": "WES13.32.01",
+    "role": "meaning"
+   }
+  ],
+  "33": [
+   {
+    "id": "MHC13.33.01",
+    "role": "meaning"
+   }
+  ],
+  "34": [
+   {
+    "id": "BAR13.34.01",
+    "role": "meaning"
+   }
+  ],
+  "35": [
+   {
+    "id": "MHC13.35-37.03",
+    "role": "meaning"
+   }
+  ],
+  "37": [
+   {
+    "id": "BAR13.37.01",
+    "role": "meaning"
+   }
+  ]
+ }
+}

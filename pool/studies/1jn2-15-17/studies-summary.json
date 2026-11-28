@@ -1,1 +1,19 @@
-{}
+{
+ "ET": {
+  "title": "Whose Love Fills the Heart? A Study of 1 John 2:15-17",
+  "validator": true,
+  "rejections": [],
+  "checks": [],
+  "stats": {
+   "ai_chars": 3939,
+   "teacher_chars": 3236,
+   "ai_share": 54,
+   "teachers": 5,
+   "quotations": 6
+  },
+  "ai_share": "54%",
+  "tamper": "13/13",
+  "frame": "frame_v2",
+  "status": "pending"
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "renderer": "study_themed_v1",
+ "full": {
+  "model": "claude-sonnet-5-5",
+  "built": "2026-11-28T14:38:52Z",
+  "title": "Awake Until He Comes",
+  "opening": {
+   "text": "Waiting is hard when nobody tells you the hour. A child waits for a parent to come home and keeps glancing at the window. This short passage in Mark is about a day no one can name, and what to do while we wait. The verses tell us the timing is kept from everyone but the Father. They then call us to stay alert, to do the work we have been given, and not to be found asleep. For a new believer this is a steadying word: you are not asked to work out the date, only to be ready.",
+   "evidence": [
+    "MRK.13.32",
+    "MRK.13.33",
+    "MRK.13.34",
+    "MRK.13.35",
+    "MRK.13.36",
+    "MRK.13.37"
+   ]
+  },
+  "sections": [
+   {
+    "heading": "A Day Kept in the Father's Hands",
+    "verses": [
+     "32"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The passage opens with a firm limit. Of that day or that hour no one knows, not the angels in heaven, not the Son, but only the Father. That can feel unsettling, as if a door has been shut in our faces. Augustine, in his comments on one of the Psalms, finds a kindness in the closed door.",
+      "evidence": [
+       "MRK.13.32",
+       "AUG13.32.5.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "AUG13.32.5.01",
+      "teacher": "Augustine",
+      "work": "Exposition on Psalm 37",
+      "text": "With terror do they hear of the coming of the last day, who will not be secure by living well: and who fain would live ill, long. But it was for useful purposes that God willed that day to remain unknown; that the heart may be ever ready to expect that of which it knows it is to come, but knows not when it is to come.",
+      "lead": "no",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "So Augustine sees the hidden day as useful. It keeps the heart leaning forward, sure the day is coming and never sure of the hour. John Wesley turns to the harder phrase, neither the Son, and gives his own reading of it in his notes.",
+      "evidence": [
+       "MRK.13.32",
+       "AUG13.32.5.01",
+       "WES13.32.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "WES13.32.01",
+      "teacher": "John Wesley",
+      "work": "Explanatory Notes upon the New Testament",
+      "text": "Neither the Son - Not as man: as man he was no more omniscient than omnipresent. But as God\nhe knows all the circumstances of it.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "Whatever questions this verse raises, its plain effect is to close the calendar. The day belongs to the Father. What is left to us is the next verse, and it is something to do.",
+      "evidence": [
+       "MRK.13.32",
+       "MRK.13.33"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Left in Charge of the House",
+    "verses": [
+     "33",
+     "34"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "Right after the limit comes the instruction: watch, keep alert, and pray, because you do not know when the time is. Matthew Henry reads the secrecy and the command together, as one thing.",
+      "evidence": [
+       "MRK.13.33",
+       "MHC13.33.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "MHC13.33.01",
+      "teacher": "Matthew Henry",
+      "work": "Matthew Henry's Commentary on the Whole Bible",
+      "text": "\"As to both, your duty is to *watch and pray.* Therefore the time is kept a secret, that you may be engaged to stand always upon your guard (Mk 13:33); *Take ye heed* of every thing that would indispose you for your Master's coming, and would render your accounts *perplexed,* and your spirits so too; *watch* for his coming, that it may not at any time be a surprise to you, and *pray* for that grace which is necessary to qualify you for it, for *ye know not when the time is;* and you are concerned to be ready for that *every day,* which may come *any day.*\"",
+      "lead": "yes",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "Then comes a picture. A man goes abroad, leaves his house, gives his servants authority, assigns each one a job, and tells the doorkeeper to keep watch. Nobody in that house is left with nothing to do. Albert Barnes hears in this a Lord who has gone away and left his household in the care of his servants.",
+      "evidence": [
+       "MRK.13.34",
+       "BAR13.34.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "BAR13.34.01",
+      "teacher": "Albert Barnes",
+      "work": "Notes on the New Testament",
+      "text": "Our Saviour here represents himself as going away, leaving his household the Church, assigning to the apostles and all his servants their duty, and leaving it uncertain when he would return. As his return was a matter of vast consequence--and as the affairs of his kingdom were entrusted to them, just as the affairs of a house are to servants, when the master is absent---so it was of Vast importance that they should be faithful at their post, defend the house from danger, and be ready for his return.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "Watching, then, is not staring at the sky. It is faithful work at an assigned post, with an eye on the road.",
+      "evidence": [
+       "MRK.13.34",
+       "MRK.13.33"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Not Found Sleeping",
+    "verses": [
+     "35",
+     "36",
+     "37"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The picture ends with a warning. The lord of the house may come at evening, at midnight, when the rooster crows, or in the morning, and he must not find his servants sleeping. Henry names what sleeping looks like in practice: carelessness and ease, and forgetting both the work and the one who is coming.",
+      "evidence": [
+       "MRK.13.35",
+       "MRK.13.36",
+       "MHC13.35-37.03"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "MHC13.35-37.03",
+      "teacher": "Matthew Henry",
+      "work": "Matthew Henry's Commentary on the Whole Bible",
+      "text": "Our great care must be, that, whenever our Lord comes, he do not *find us sleeping,* secure in ourselves, off our guard, indulging ourselves in ease and sloth, mindless of our work and duty, and thoughtless of our Lord's coming; *ready* to say, He will not come, and *unready* to meet him. (4.) His coming will indeed be *coming suddenly;* it will be a great *surprise* and *terror* to those that are careless, and asleep, it will come upon them as a thief in the night.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "The last verse widens the circle: what is said to some is said to all. Albert Barnes takes that word all and presses it onto each reader's own life, since none of us knows the time of our own death.",
+      "evidence": [
+       "MRK.13.37",
+       "BAR13.37.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "BAR13.37.01",
+      "teacher": "Albert Barnes",
+      "work": "Notes on the New Testament",
+      "text": "All, Watch. This command was proper, not only for those who were expecting the calamities that were soon to come upon the Jews, but for all who are soon to die, and to go to the judgment. We know not the time of our death. We know not how soon we shall be called to the judgment. The Son of man may come at any moment, and we should, therefore, be ready.",
+      "lead": "yes",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "That includes you, and it includes me. Staying awake means living today as people who expect to answer to their Lord, doing what he has put in our hands, with hearts turned toward him.",
+      "evidence": [
+       "MRK.13.37",
+       "MRK.13.36"
+      ]
+     }
+    ]
+   }
+  ],
+  "road": {
+   "ref": "Acts 1:7",
+   "votes": "21",
+   "scripture": "He said to them, “It isn’t for you to know times or seasons which the Father has set within his own authority.",
+   "text": "Acts 1:7 gives us another look at this same silence. It says it isn't for you to know times or seasons, which the Father has set within his own authority. Mark tells us that only the Father knows the day. Acts tells us why that knowledge is not ours to chase: it sits within the Father's own authority. Matthew Henry reads this as a caution for the church in all ages, and John Gill calls curious digging into such matters vain. So the not knowing in Mark is not a gap that someone must fill by clever counting. It is a boundary set by the Father himself. We can stop straining at the hidden things and give ourselves to the watching and working that Mark puts in our hands.",
+   "evidence": [
+    "ACT.1.7",
+    "MRK.13.32",
+    "MRK.13.33",
+    "MHC1.7.03",
+    "GIL1.7.04"
+   ],
+   "prompt": "Where do you spend more energy: wondering about things God has kept hidden, or doing the work he has put in your hands today?",
+   "quotes": [
+    {
+     "id": "MHC1.7.03",
+     "teacher": "Matthew Henry",
+     "work": "Matthew Henry's Commentary on the Whole Bible",
+     "text": "1. The knowledge of this is not allowed to them: *It is not for you to know,* and therefore it is not for you to ask. (1.) Christ is now parting from them, and parts in love; and yet he gives them this rebuke, which is intended for a caution to his church in all ages, to take heed of splitting upon the rock which was fatal to our first parents—an inordinate desire of forbidden knowledge, and intruding into things which we have not seen because God has not shown them."
+    },
+    {
+     "id": "GIL1.7.04",
+     "teacher": "John Gill",
+     "work": "An Exposition of the Old and New Testament",
+     "text": "Which the Father hath put in his own power; and not in the power of a creature, no, not of the angels; see Matthew 24:36 wherefore it is vain and sinful, as well as fruitless, to indulge a curious inquiry into these things, or into the times and seasons of what is future; as of the time of a man's death, of the end of the world, of the second coming of Christ; only those things should be looked into which God has revealed, and put into the power of man to know by diligent search and inquiry. Says R. Simeon (l),"
+    }
+   ]
+  },
+  "hill": {
+   "ref": "Matthew 24:36",
+   "votes": "39",
+   "scripture": "“But no one knows of that day and hour, not even the angels of heaven, but my Father only.",
+   "text": "Next we step into Matthew's telling of this same truth about that day and hour, where the angels are named again and the Father stands alone as the one who knows. Come and see how the words land there.",
+   "evidence": [
+    "MAT.24.36"
+   ]
+  },
+  "sources": [
+   "Albert Barnes, Notes on the New Testament (public domain)",
+   "Augustine, Exposition on Psalm 37 (public domain); NPNF translation, checked against the CCEL text",
+   "John Gill, An Exposition of the Old and New Testament (public domain)",
+   "John Wesley, Explanatory Notes upon the New Testament (public domain)",
+   "Matthew Henry, Matthew Henry's Commentary on the Whole Bible (public domain)",
+   "Scripture: World English Bible (public domain)",
+   "Cross references: OpenBible.info (CC BY)"
+  ]
+ },
+ "study": {
+  "key": "ET",
+  "title": "Awake Until He Comes",
+  "shape": "themed",
+  "place": "Mark 13"
+ },
+ "scripture": {
+  "32": "“But of that day or that hour no one knows—not even the angels in heaven, nor the Son, but only the Father.",
+  "33": "Watch, keep alert, and pray; for you don’t know when the time is.",
+  "34": "“It is like a man traveling to another country, having left his house and given authority to his servants, and to each one his work, and also commanded the doorkeeper to keep watch.",
+  "35": "Watch therefore, for you don’t know when the lord of the house is coming—whether at evening, or at midnight, or when the rooster crows, or in the morning;",
+  "36": "lest, coming suddenly, he might find you sleeping.",
+  "37": "What I tell you, I tell all: Watch!”"
+ },
+ "verse_questions": {},
+ "summaries": {},
+ "headings": {},
+ "labels": {
+  "page_title": "Rabbit study {key}: {title} ({scope})",
+  "study_heading": "Study {key}: {title}",
+  "verse_heading": "{place}:{verse}",
+  "focus": "Rabbit's own focus:",
+  "take": "Rabbit's own take:",
+  "verse_question": "Rabbit's question:",
+  "study_question": "Rabbit's question for this study:",
+  "closing": "Rabbit's take-away:",
+  "closing_short": "Rabbit's closing reflection:",
+  "ai_heading": "Heading by AI",
+  "ai_summary": "Modern language, by AI",
+  "own_words": "{teacher} in his own words",
+  "covers": "(this note covers {first}-{last})",
+  "gill_footnote": "Gill's footnote for this quotation:",
+  "ibid": "{raw} (the same work: {work})",
+  "jewish_source": "A later Jewish writing that Gill cites; not a statement of what people believed in Jesus's day.",
+  "roles": {
+   "overview": "Overview",
+   "meaning": "What it means",
+   "word": "The word",
+   "doctrine": "The teaching",
+   "tension": "Where teachers differ",
+   "context": "Background",
+   "application": "Living it",
+   "warning": "A warning"
+  },
+  "teacher_names": {
+   "matthew-henry": "Matthew Henry",
+   "john-calvin": "John Calvin",
+   "john-gill": "John Gill",
+   "jamieson-fausset-brown": "Jamieson, Fausset & Brown",
+   "augustine": "Augustine",
+   "chrysostom": "John Chrysostom",
+   "cyril": "Cyril of Alexandria",
+   "barnes": "Albert Barnes",
+   "wesley": "John Wesley"
+  },
+  "ai_text": "Written by AI",
+  "opening": "Opening",
+  "road_heading": "🕍 Rabbi Road",
+  "road_line": "Returning by way of {ref}:",
+  "hill_heading": "🐇 What's Over the Hill",
+  "prompt": "💬",
+  "rabbit_note": "Rabbit's note:",
+  "road_votes": "(chosen by code: the top cross-reference for this passage at OpenBible.info, {votes} votes)",
+  "hill_votes": "(chosen by code: one hop on from {road}, {votes} votes)",
+  "sources_heading": "Sources consulted",
+  "ellipsis": "…",
+  "whole_passage": "Read the whole passage from {teacher}",
+  "scripture_ref": "{place}:{verse}"
+ },
+ "note": "Scripture and public-domain commentary, with a narrative written by AI.",
+ "credits": "RabbiRabbit weaves these sources together. Check every quotation against your own Bible and commentaries before teaching.",
+ "stats_line": "6 quotations from 4 teachers; validator and themed-study checks passed."
+}

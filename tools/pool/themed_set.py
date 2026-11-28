@@ -68,7 +68,7 @@ def build(slug):
         d = json.load(open(f)); secs = plan_sections(d['study'], M)
         st = dict(key=key, shape='themed', scope=(lo, hi), title=d['study']['title'], themed=d, sections=secs)
         req = copy.deepcopy(req0); req.update(lo=lo, hi=hi, shape='themed', budget=40000, scope=M['scope']['ref'],
-                                              movements=[[m['start'], m['end']] for m in un.get('movements') or []])
+                                              movements=TS.sections_as_movements(d['study']))
         plan = dict(scope=req['scope'], edition='WEB', verses={str(s['verse']): [dict(id=i, role=r) for i, r in s['ids']] for s in secs})
         gaps = V.make_gaps(pool, req, cov, 'public'); v = V.validate(plan, pool, req, gaps, 'public', req['budget'])
         probs, stats = TS.check(d['study'], M); ids = [i for s in secs for i, _ in s['ids']]

@@ -76,6 +76,7 @@ jobs:
         env:
           IN_KEY: ${{ inputs.key }}
         run: |
+          set +e   # one set that does not build must not stop the others
           for S in $PASSED; do
             if [ "$S" = "jhn3-16-21" ]; then
               python3 -B tools/pool/build_studies_jhn.py pool/studies/jhn3-16-21/diagnostic-jhn3-16-21-public.json pool/studies/jhn3-16-21 &&

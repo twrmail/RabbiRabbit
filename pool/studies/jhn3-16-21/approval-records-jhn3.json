@@ -138,8 +138,8 @@
   "status": "pending",
   "fingerprints": {
    "source": "9ad9ac27181f5ccc957b5bb50ac3fed019d3fc17368e9838a40874cc6734e423",
-   "pieces": "9b2db89f858e19b6a13652c3782383306e96a98e062b32c30eb06cba516ea657",
-   "frame": "1e60d28f74fe82ecbd9f0ac014a66fd0b8c347daaeb169bd2784e62b85e4200f"
+   "pieces": "dba34da5b7ef127bfac0686724a30d4149abc083732c759b92565b3f46a9ee72",
+   "frame": "8e9845a42f6a2445fd9324e24a464865c3e4b3b510a385b564c235375828e617"
   },
   "frame_version": "frame_v2",
   "build": "public",
