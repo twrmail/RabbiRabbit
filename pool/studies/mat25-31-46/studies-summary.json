@@ -1,1 +1,19 @@
-{}
+{
+ "ET": {
+  "title": "The Shepherd King and the Least of These",
+  "validator": true,
+  "rejections": [],
+  "checks": [],
+  "stats": {
+   "ai_chars": 4676,
+   "teacher_chars": 4196,
+   "ai_share": 52,
+   "teachers": 8,
+   "quotations": 12
+  },
+  "ai_share": "52%",
+  "tamper": "13/13",
+  "frame": "frame_v2",
+  "status": "pending"
+ }
+}

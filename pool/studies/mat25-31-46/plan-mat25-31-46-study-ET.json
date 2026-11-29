@@ -1,0 +1,78 @@
+{
+ "scope": "Matthew 25:31-46",
+ "edition": "WEB",
+ "verses": {
+  "31": [
+   {
+    "id": "WES25.31.01",
+    "role": "meaning"
+   }
+  ],
+  "32": [
+   {
+    "id": "CAL25.32.03",
+    "role": "meaning"
+   }
+  ],
+  "34": [
+   {
+    "id": "CHR25.34.1.01",
+    "role": "meaning"
+   }
+  ],
+  "35": [
+   {
+    "id": "BAR25.35.01",
+    "role": "meaning"
+   }
+  ],
+  "36": [
+   {
+    "id": "GIL25.36.02",
+    "role": "meaning"
+   }
+  ],
+  "37": [
+   {
+    "id": "CAL25.37.02",
+    "role": "meaning"
+   }
+  ],
+  "40": [
+   {
+    "id": "JFB25.40.06",
+    "role": "meaning"
+   }
+  ],
+  "41": [
+   {
+    "id": "JFB25.41.02",
+    "role": "meaning"
+   }
+  ],
+  "42": [
+   {
+    "id": "CHR25.42-43.1.05",
+    "role": "meaning"
+   }
+  ],
+  "44": [
+   {
+    "id": "MHC25.44.01",
+    "role": "meaning"
+   }
+  ],
+  "45": [
+   {
+    "id": "MHC25.45.01",
+    "role": "meaning"
+   }
+  ],
+  "46": [
+   {
+    "id": "AUG25.46.1.05",
+    "role": "meaning"
+   }
+  ]
+ }
+}

@@ -1,1 +1,21 @@
-{}
+{
+ "ET": {
+  "approver": null,
+  "timestamp": null,
+  "status": "pending",
+  "fingerprints": {
+   "source": "3f77daccffdb4d802d26c52732a8feeac26807de508e8dc2c89202e4db40dddc",
+   "pieces": "ebb587501fa4cc8004653e06edc2993e69a152dad4901b735e7219b584ed3e18",
+   "frame": "fd15c206ff43edbe72c1ed6b35c0365879620fb9ca03885f384f380cae2c8aa8"
+  },
+  "frame_version": "frame_v2",
+  "build": "public",
+  "validator": {
+   "passed": true,
+   "build": "public"
+  },
+  "accepted_gaps": [],
+  "gaps_at_creation": [],
+  "note": "Matthew 25:31-46 study ET, The Shepherd King and the Least of These"
+ }
+}

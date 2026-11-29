@@ -1,0 +1,429 @@
+{
+ "renderer": "study_themed_v1",
+ "full": {
+  "model": "claude-sonnet-5-5",
+  "built": "2026-11-29T09:17:45Z",
+  "title": "The Shepherd King and the Least of These",
+  "opening": {
+   "text": "Picture a crowd so vast that it holds every nation, all waiting to see where they will stand. That is the scene these verses set before us. The Son of Man comes in glory, a shepherd sorts sheep from goats, and the King speaks to each side. What startles is the question that decides things. It is not how clever or famous anyone was. It is what they did when someone hungry, thirsty, lonely, cold, sick, or locked up was right in front of them. In this study we will see the Judge on his throne, hear the welcome he gives, listen to the surprise on both sides, and face the sentence that follows. Let it steady you and stir you, because the passage says the King counts small kindnesses as done to him.",
+   "evidence": [
+    "MAT.25.31",
+    "MAT.25.32",
+    "MAT.25.33",
+    "MAT.25.34",
+    "MAT.25.35",
+    "MAT.25.40"
+   ]
+  },
+  "sections": [
+   {
+    "heading": "The Judge Takes His Throne",
+    "verses": [
+     "31",
+     "32",
+     "33"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The passage opens with glory. The Son of Man comes, the holy angels with him, and he sits on the throne of his glory. John Wesley finds the scene so vivid that he can hardly read it without picturing himself standing there.",
+      "evidence": [
+       "MAT.25.31",
+       "WES25.31.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "WES25.31.01",
+      "teacher": "John Wesley",
+      "work": "Explanatory Notes upon the New Testament",
+      "text": "When the Son of man shall come in his glory, and all the holy angels with him - With what\nmajesty and grandeur does our Lord here speak of himself Giving us one of the noblest instances\nof the true sublime. Indeed not many descriptions in the sacred writings themselves seem to equal\nthis. Methinks we can hardly read it without imagining ourselves before the awful tribunal it\ndescribes.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "Then all the nations are gathered, and the King separates them as a shepherd separates sheep from goats, sheep on his right and goats on his left. John Calvin tells us what this separation says about the time before it.",
+      "evidence": [
+       "MAT.25.32",
+       "MAT.25.33",
+       "CAL25.32.03"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CAL25.32.03",
+      "teacher": "John Calvin",
+      "work": "Calvin commentary MAT",
+      "text": "When our Lord says that the separation of the sheep from the goats is delayed till that day, he means that the wicked are now mixed with the good and holy, so that they live together in the same flock of God.",
+      "lead": "yes",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "So for now the flock is mixed, and we may stand beside someone without knowing how they will be sorted. That work belongs to the Shepherd, not to us. Ours is to follow him well.",
+      "evidence": [
+       "MAT.25.32"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Come, Blessed: The Welcome",
+    "verses": [
+     "34",
+     "35",
+     "36"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "To those on his right the King speaks first, and his opening word is come. John Chrysostom lingers over how honoring these words are and over the way the gift is described.",
+      "evidence": [
+       "MAT.25.34",
+       "CHR25.34.1.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CHR25.34.1.01",
+      "teacher": "John Chrysostom",
+      "work": "Homily on the Gospel of Matthew 79",
+      "text": "Of what honor, of what blessedness are these words? And He said not, Take, but, \"Inherit,\" as one's own, as your Father's, as yours, as due to you from the first. For, before you were, saith He, these things had been prepared, and made ready for you, forasmuch as I knew you would be such as you are.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "Then the King gives his reason. He was hungry, thirsty, a stranger, naked, sick, and in prison, and each time someone met the need. Albert Barnes points to the bond that lies behind this list.",
+      "evidence": [
+       "MAT.25.35",
+       "MAT.25.36",
+       "BAR25.35.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "BAR25.35.01",
+      "teacher": "Albert Barnes",
+      "work": "Notes on the New Testament",
+      "text": "The union between Christ and his people is the most tender and endearing of all connexions.",
+      "lead": "yes",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "John Gill takes one item, visiting the sick, and shows how much more it asks than a quick hello.",
+      "evidence": [
+       "MAT.25.36",
+       "GIL25.36.02"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "GIL25.36.02",
+      "teacher": "John Gill",
+      "work": "An Exposition of the Old and New Testament",
+      "text": "I was sick, and ye visited me, or \"looked after me\", or \"over me\": or, as the Persic version renders it, ye had the care of me; and which is the true sense and import of the word: for it not only intends visits paid to sick persons in a Christian manner, relieving them with their substance, giving good advice, or speaking comfortable words to them; but attending them, and waiting on them, and doing such things for them which, in their weak state, they are not capable of doing for themselves.",
+      "lead": "no",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "Notice the order. The kingdom was prepared from the foundation of the world, and the deeds are named afterward. For a new believer that is good news about where the welcome comes from. It is also a call to let your faith have hands and feet.",
+      "evidence": [
+       "MAT.25.34",
+       "MAT.25.35"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "When Did We See You?",
+    "verses": [
+     "37",
+     "38",
+     "39",
+     "40"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "The righteous are puzzled. They do not remember ever doing these things for the King. Calvin reads this wonder as a lesson for us.",
+      "evidence": [
+       "MAT.25.37",
+       "MAT.25.38",
+       "MAT.25.39",
+       "CAL25.37.02"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CAL25.37.02",
+      "teacher": "John Calvin",
+      "work": "Calvin commentary MAT",
+      "text": "The admiration which Christ here expresses is intended to instruct us to rise above the apprehension of our flesh, whenever afflicted brethren ask our confidence and aid, that the aspect of a despised man may not hinder us from treating him with kindness.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "The King answers that whatever was done for one of the least of these his brothers was done for him. Jamieson, Fausset and Brown pinpoint what exactly astonishes the righteous.",
+      "evidence": [
+       "MAT.25.40",
+       "JFB25.40.06"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "JFB25.40.06",
+      "teacher": "Jamieson, Fausset & Brown",
+      "work": "Commentary Critical and Explanatory on the Whole Bible",
+      "text": "The surprise expressed is not at their being told that they acted from love to Christ, but that Christ Himself was the Personal Object of all their deeds: that they found Him hungry, and supplied Him with food: that they brought water to Him, and slaked His thirst; that seeing Him naked and shivering, they put warm clothing upon Him, paid Him visits when lying in prison for the truth, and sat by His bedside when laid down with sickness.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "So when someone in need crosses your path, remember whom the King says may be standing there. You do not have to feel important to serve. A meal or a visit is already seen.",
+      "evidence": [
+       "MAT.25.40"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Depart, and the Two Endings",
+    "verses": [
+     "41",
+     "42",
+     "43",
+     "44",
+     "45",
+     "46"
+    ],
+    "flow": [
+     {
+      "kind": "text",
+      "text": "On the left the words turn hard. The King says depart, and names the fire prepared for the devil and his angels. Jamieson, Fausset and Brown give voice to the King's reply, echoing the distance these people kept.",
+      "evidence": [
+       "MAT.25.41",
+       "JFB25.41.02"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "JFB25.41.02",
+      "teacher": "Jamieson, Fausset & Brown",
+      "work": "Commentary Critical and Explanatory on the Whole Bible",
+      "text": "In the disguise of these poor members of Mine I came soliciting your pity, but ye shut up your bowels of compassion from Me: I asked relief, but ye had none to give Me. Take back therefore your own coldness, your own contemptuous distance: Ye bid Me away from your presence, and now I bid you from Mine—Depart from Me, ye cursed!\"",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "The next two verses run the same list in reverse: the same needs, met by nothing. Chrysostom asks whether such suffering would not melt even an enemy's heart.",
+      "evidence": [
+       "MAT.25.42",
+       "MAT.25.43",
+       "CHR25.42-43.1.05"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "CHR25.42-43.1.05",
+      "teacher": "John Chrysostom",
+      "work": "Homily on the Gospel of Matthew 79",
+      "text": "\"For I was an hungered, and ye gave me no meat.\" For though He that came to thee had been thine enemy, were not His sufferings enough to have overcome and subdued even the merciless? hunger, and cold, and bonds, and nakedness, and sickness, and to wander everywhere houseless? These things are sufficient even to destroy enmity. But ye did not these things even to a friend, being at once friend, and benefactor, and Lord.",
+      "lead": "no",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "This group also asks when they saw him. Matthew Henry looks at the way they ask.",
+      "evidence": [
+       "MAT.25.44",
+       "MHC25.44.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "MHC25.44.01",
+      "teacher": "Matthew Henry",
+      "work": "Matthew Henry's Commentary on the Whole Bible",
+      "text": "The manner of their pleading bespeaks their present precipitation. They cut it short, as men in haste; *when saw we thee hungry, or thirsty, or naked?* They care not to repeat the charge, as conscious to themselves of their own guilt, and unable to bear the terrors of the judgment.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "The King's answer mirrors the first: what was not done for the least was not done for him. Henry draws out how closely Christ is tied to his people.",
+      "evidence": [
+       "MAT.25.45",
+       "MHC25.45.01"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "MHC25.45.01",
+      "teacher": "Matthew Henry",
+      "work": "Matthew Henry's Commentary on the Whole Bible",
+      "text": "Note, What is done against the faithful disciples and followers of Christ, even the least of them, he takes as done against himself. He is reproached and persecuted in them, for they are reproached and persecuted for his sake, and *in all their afflictions he is afflicted.* He that touches them, touches him in a part no less tender than the apple of his eye.",
+      "lead": "yes",
+      "tail": "no"
+     },
+     {
+      "kind": "text",
+      "text": "The passage ends with two destinations, eternal punishment and eternal life. Augustine, thinking of eternal life, points to what it holds.",
+      "evidence": [
+       "MAT.25.46",
+       "AUG25.46.1.05"
+      ]
+     },
+     {
+      "kind": "quote",
+      "id": "AUG25.46.1.05",
+      "teacher": "Augustine",
+      "work": "Catena Aurea by Aquinas",
+      "text": "That which the Lord spoke to His servant Moses, I am that I am, (Exod. 3:14.) this we shall contemplate when we shall live in eternity. For thus the Lord speaks, This is life eternal, that they might know thee the only true God.",
+      "lead": "yes",
+      "tail": "yes"
+     },
+     {
+      "kind": "text",
+      "text": "These are sober verses. Take them as an invitation to stay awake to the people God places in front of you.",
+      "evidence": [
+       "MAT.25.45",
+       "MAT.25.46"
+      ]
+     }
+    ]
+   }
+  ],
+  "road": {
+   "ref": "Proverbs 19:17",
+   "votes": "63",
+   "scripture": "He who has pity on the poor lends to the LORD; he will reward him.",
+   "text": "Now step over to a proverb. It says that whoever has pity on the poor lends to the LORD, and he will reward him. Hold that beside the King's words. In our verses the righteous are startled to learn that the hungry person they fed was tied to the King himself. The proverb puts the same truth in the language of a loan: care for the poor is lent to the LORD, and a loan is something that gets repaid. It also changes how the left-hand side looks. The need they walked past was a loan they would not make. Gill, in the passage printed below, says the repayment may come in this life or the next, and as grace, not as a debt. That fits the welcome, where the kingdom was prepared before any deed was done. Come back to the sheep, then, and see that giving to the poor is received as a gift to the King, and the reward is just as freely given.",
+   "evidence": [
+    "PRO.19.17",
+    "MAT.25.40",
+    "MAT.25.34",
+    "MAT.25.45",
+    "GIL19.17.02"
+   ],
+   "prompt": "Who near you is hungry, lonely, or overlooked right now, and what one small thing could you do for them this week, remembering the King?",
+   "quotes": [
+    {
+     "id": "GIL19.17.02",
+     "teacher": "John Gill",
+     "work": "An Exposition of the Old and New Testament",
+     "text": "and that which he hath given will, he pay him again; either in this life, in things temporal and spiritual, increasing his worldly substance, blessing his posterity, granting him larger measures of grace, indulging him with his gracious presence, and giving him peace of mind, which passeth all understanding; or in the world to come; not as a reward of debt, but of grace; see Ecclesiastes 11:1."
+    }
+   ]
+  },
+  "hill": {
+   "ref": "Proverbs 28:27",
+   "votes": "52",
+   "scripture": "One who gives to the poor has no lack; but one who closes his eyes will have many curses.",
+   "text": "Our next stop is a single proverb that sets giving and closing the eyes side by side, much as the sheep and goats stand side by side here. Come and see what it promises to the open hand and what it warns to the shut eye.",
+   "evidence": [
+    "PRO.28.27"
+   ]
+  },
+  "sources": [
+   "Albert Barnes, Notes on the New Testament (public domain)",
+   "Augustine, Catena Aurea by Aquinas (public domain); NPNF translation, checked against the CCEL text",
+   "Jamieson, Fausset & Brown, Commentary Critical and Explanatory on the Whole Bible (public domain)",
+   "John Calvin, Calvin commentary MAT (public domain)",
+   "John Chrysostom, Homily on the Gospel of Matthew 79 (public domain); NPNF translation, checked against the CCEL text",
+   "John Gill, An Exposition of the Old and New Testament (public domain)",
+   "John Wesley, Explanatory Notes upon the New Testament (public domain)",
+   "Matthew Henry, Matthew Henry's Commentary on the Whole Bible (public domain)",
+   "Scripture: World English Bible (public domain)",
+   "Cross references: OpenBible.info (CC BY)"
+  ]
+ },
+ "study": {
+  "key": "ET",
+  "title": "The Shepherd King and the Least of These",
+  "shape": "themed",
+  "place": "Matthew 25"
+ },
+ "scripture": {
+  "31": "“But when the Son of Man comes in his glory, and all the holy angels with him, then he will sit on the throne of his glory.",
+  "32": "Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats.",
+  "33": "He will set the sheep on his right hand, but the goats on the left.",
+  "34": "Then the King will tell those on his right hand, ‘Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world;",
+  "35": "for I was hungry and you gave me food to eat. I was thirsty and you gave me drink. I was a stranger and you took me in.",
+  "36": "I was naked and you clothed me. I was sick and you visited me. I was in prison and you came to me.’",
+  "37": "“Then the righteous will answer him, saying, ‘Lord, when did we see you hungry and feed you, or thirsty and give you a drink?",
+  "38": "When did we see you as a stranger and take you in, or naked and clothe you?",
+  "39": "When did we see you sick or in prison and come to you?’",
+  "40": "“The King will answer them, ‘Most certainly I tell you, because you did it to one of the least of these my brothers, you did it to me.’",
+  "41": "Then he will say also to those on the left hand, ‘Depart from me, you cursed, into the eternal fire which is prepared for the devil and his angels;",
+  "42": "for I was hungry, and you didn’t give me food to eat; I was thirsty, and you gave me no drink;",
+  "43": "I was a stranger, and you didn’t take me in; naked, and you didn’t clothe me; sick, and in prison, and you didn’t visit me.’",
+  "44": "“Then they will also answer, saying, ‘Lord, when did we see you hungry, or thirsty, or a stranger, or naked, or sick, or in prison, and didn’t help you?’",
+  "45": "“Then he will answer them, saying, ‘Most certainly I tell you, because you didn’t do it to one of the least of these, you didn’t do it to me.’",
+  "46": "These will go away into eternal punishment, but the righteous into eternal life.”"
+ },
+ "verse_questions": {},
+ "summaries": {},
+ "headings": {},
+ "labels": {
+  "page_title": "Rabbit study {key}: {title} ({scope})",
+  "study_heading": "Study {key}: {title}",
+  "verse_heading": "{place}:{verse}",
+  "focus": "Rabbit's own focus:",
+  "take": "Rabbit's own take:",
+  "verse_question": "Rabbit's question:",
+  "study_question": "Rabbit's question for this study:",
+  "closing": "Rabbit's take-away:",
+  "closing_short": "Rabbit's closing reflection:",
+  "ai_heading": "Heading by AI",
+  "ai_summary": "Modern language, by AI",
+  "own_words": "{teacher} in his own words",
+  "covers": "(this note covers {first}-{last})",
+  "gill_footnote": "Gill's footnote for this quotation:",
+  "ibid": "{raw} (the same work: {work})",
+  "jewish_source": "A later Jewish writing that Gill cites; not a statement of what people believed in Jesus's day.",
+  "roles": {
+   "overview": "Overview",
+   "meaning": "What it means",
+   "word": "The word",
+   "doctrine": "The teaching",
+   "tension": "Where teachers differ",
+   "context": "Background",
+   "application": "Living it",
+   "warning": "A warning"
+  },
+  "teacher_names": {
+   "matthew-henry": "Matthew Henry",
+   "john-calvin": "John Calvin",
+   "john-gill": "John Gill",
+   "jamieson-fausset-brown": "Jamieson, Fausset & Brown",
+   "augustine": "Augustine",
+   "chrysostom": "John Chrysostom",
+   "cyril": "Cyril of Alexandria",
+   "barnes": "Albert Barnes",
+   "wesley": "John Wesley"
+  },
+  "ai_text": "Written by AI",
+  "opening": "Opening",
+  "road_heading": "🕍 Rabbi Road",
+  "road_line": "Returning by way of {ref}:",
+  "hill_heading": "🐇 What's Over the Hill",
+  "prompt": "💬",
+  "rabbit_note": "Rabbit's note:",
+  "road_votes": "(chosen by code: the top cross-reference for this passage at OpenBible.info, {votes} votes)",
+  "hill_votes": "(chosen by code: one hop on from {road}, {votes} votes)",
+  "sources_heading": "Sources consulted",
+  "ellipsis": "…",
+  "whole_passage": "Read the whole passage from {teacher}",
+  "scripture_ref": "{place}:{verse}"
+ },
+ "note": "Scripture and public-domain commentary, with a narrative written by AI.",
+ "credits": "RabbiRabbit weaves these sources together. Check every quotation against your own Bible and commentaries before teaching.",
+ "stats_line": "12 quotations from 8 teachers; validator and themed-study checks passed."
+}
