@@ -1,0 +1,60 @@
+{
+ "scope": "Ephesians 1:15-23",
+ "edition": "WEB",
+ "verses": {
+  "15": [
+   {
+    "id": "CHR1.15-16.1.01",
+    "role": "meaning"
+   }
+  ],
+  "16": [
+   {
+    "id": "CAL1.16.01",
+    "role": "meaning"
+   }
+  ],
+  "17": [
+   {
+    "id": "CAL1.17.04",
+    "role": "meaning"
+   }
+  ],
+  "18": [
+   {
+    "id": "MHC1.18.02",
+    "role": "meaning"
+   }
+  ],
+  "19": [
+   {
+    "id": "BAR1.19.03",
+    "role": "meaning"
+   }
+  ],
+  "20": [
+   {
+    "id": "BAR1.20.01",
+    "role": "meaning"
+   }
+  ],
+  "21": [
+   {
+    "id": "MHC1.21.01",
+    "role": "meaning"
+   }
+  ],
+  "22": [
+   {
+    "id": "CHR1.22.1.04",
+    "role": "meaning"
+   }
+  ],
+  "23": [
+   {
+    "id": "JFB1.23.01",
+    "role": "meaning"
+   }
+  ]
+ }
+}

@@ -1,1 +1,21 @@
-{}
+{
+ "ET2": {
+  "approver": null,
+  "timestamp": null,
+  "status": "pending",
+  "fingerprints": {
+   "source": "8aeb4c2a39710c78ae7f6de3d06aecf37dacbbfaa995de6a67a8155ea18e21e6",
+   "pieces": "750d1eef9b47dac9687d2288ab8be72e4396445c6d10277efb447cafc3a5a8cd",
+   "frame": "59d0d42d6d3924d0b54b7684582760db2412900f60cf57520d8239f4643b5f0d"
+  },
+  "frame_version": "frame_v2",
+  "build": "public",
+  "validator": {
+   "passed": true,
+   "build": "public"
+  },
+  "accepted_gaps": [],
+  "gaps_at_creation": [],
+  "note": "Ephesians 1:15-23 study ET2, Eyes Opened to the Power at Work in You"
+ }
+}

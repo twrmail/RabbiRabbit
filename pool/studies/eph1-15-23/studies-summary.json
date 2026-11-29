@@ -1,1 +1,19 @@
-{}
+{
+ "ET2": {
+  "title": "Eyes Opened to the Power at Work in You",
+  "validator": true,
+  "rejections": [],
+  "checks": [],
+  "stats": {
+   "ai_chars": 4715,
+   "teacher_chars": 4376,
+   "ai_share": 51,
+   "teachers": 5,
+   "quotations": 9
+  },
+  "ai_share": "51%",
+  "tamper": "13/13",
+  "frame": "frame_v2",
+  "status": "pending"
+ }
+}

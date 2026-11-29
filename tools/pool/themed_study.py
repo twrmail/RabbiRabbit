@@ -142,6 +142,10 @@ CRITIC = FS.CRITIC + "\nAlso flag narrative that misdescribes the quotation prin
 def _name_words(teacher):
     return [w for w in re.findall(r'[A-Z][a-z]+', teacher) if w not in ('John', 'Matthew', 'Albert')]
 
+# Room for thinking plus the study. A 16-verse passage (Matthew 25:31-46) ran out at 8000 (Nov 29): the model's thinking used it all.
+MAX_TOKENS = 24000
+CRITIC_MAX_TOKENS = 12000
+
 def sections_as_movements(F_):
     """A themed study draws its own sections, so V17 (two teachers) is checked per section, not per planned movement of the unit."""
     return [[min(s['verses']), max(s['verses'])] for s in F_['sections'] if s.get('verses')]
@@ -238,16 +242,17 @@ def run(model, attempts, max_cost, key='ET', slug='jhn3-16-21'):
     msg = user; os.makedirs(FULL, exist_ok=True)
     for n in range(attempts):
         if log['spent'] >= max_cost: log['stopped'] = f'cost cap ${max_cost}'; break
-        try: text, cost, usage = FS.ask(model, SYSTEM, msg, max_tokens=8000)
+        try: text, cost, usage = FS.ask(model, SYSTEM, msg, max_tokens=MAX_TOKENS)
         except FS.ApiError as e: log['attempts'].append(dict(n=n + 1, error=str(e))); print(f'attempt {n + 1}: {e}'); log['stopped'] = 'API error'; break
         log['spent'] += cost; F = FS.parse(text)
-        probs, stats = check(F, M) if F is not None else ([('F1', 'reply was not JSON')], {})
+        cut = (usage or {}).get('output_tokens', 0) >= MAX_TOKENS
+        probs, stats = check(F, M) if F is not None else ([('F1', 'reply was cut off at the length allowance (thinking used most of it); write it more briefly' if cut else 'reply was not JSON')], {})
         log['attempts'].append(dict(n=n + 1, cost=round(cost, 4), usage=usage, problems=probs, stats=stats, reply=text))
         print(f'attempt {n + 1}: {len(probs)} problems, ${cost:.4f}', *[f'  {r}: {m}' for r, m in probs[:12]], sep='\n')
         if not probs:
             out = dict(schema=SCHEMA, model=model, built=log['started'], destinations=log['destinations'], profile='free', study=F)
             try:
-                ctext, ccost, cu = FS.ask(model, CRITIC, critic_message(M, F)); log['spent'] += ccost; cj = FS.parse(ctext)
+                ctext, ccost, cu = FS.ask(model, CRITIC, critic_message(M, F), max_tokens=CRITIC_MAX_TOKENS); log['spent'] += ccost; cj = FS.parse(ctext)
                 notes = cj.get('notes') if isinstance(cj, dict) and isinstance(cj.get('notes'), list) else None
                 out['critic'] = dict(model=model, notes=notes if notes is not None else [], ok=notes is not None, raw=None if notes is not None else ctext)
                 log['critic'] = dict(cost=round(ccost, 4), usage=cu, notes=out['critic']['notes'])
