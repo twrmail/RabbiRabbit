@@ -1,0 +1,110 @@
+{
+ "schema": "themed_study_run_v1",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-29T09:17:45Z",
+ "destinations": {
+  "road": "Proverbs 19:17",
+  "hill": "Proverbs 28:27"
+ },
+ "key": "ET",
+ "set": "mat25-31-46",
+ "attempts": [
+  {
+   "n": 1,
+   "cost": 0.3838,
+   "usage": {
+    "input_tokens": 50071,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 15570,
+    "output_tokens_details": {
+     "thinking_tokens": 12849
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [
+    [
+     "T7",
+     "section 2 item 2: the quotation starts mid-thought ('And He said not, Take, but, \"Inherit,\" a' leans on the sentence before)"
+    ],
+    [
+     "T7",
+     "section 4 item 4: the quotation starts mid-thought ('For though He that came to thee had been' leans on the sentence before)"
+    ],
+    [
+     "T6",
+     "14 quotations (at most 12)"
+    ],
+    [
+     "W2",
+     "over_the_hill: evidence ['MAT.25.45'] not allowed here"
+    ]
+   ],
+   "stats": {
+    "ai_chars": 4762,
+    "teacher_chars": 4526,
+    "ai_share": 51,
+    "teachers": 8,
+    "quotations": 14
+   },
+   "reply": "{\"title\":\"The Shepherd King and the Least of These\",\"opening\":{\"text\":\"Picture a crowd so vast that it holds every nation, all waiting to see where they will stand. That is the scene these verses set before us. The Son of Man comes in glory, a shepherd sorts sheep from goats, and the King speaks to each side. What startles is the question that decides things. It is not how clever or famous anyone was. It is what they did when someone hungry, thirsty, lonely, cold, sick, or locked up was right in front of them. In this study we will see the Judge on his throne, hear the welcome he gives, listen to the surprise on both sides, and face the sentence that follows. Let it steady you and stir you, because the passage says the King counts small kindnesses as done to him.\",\"evidence\":[\"MAT.25.31\",\"MAT.25.32\",\"MAT.25.33\",\"MAT.25.34\",\"MAT.25.35\",\"MAT.25.40\"]},\"sections\":[{\"heading\":\"The Judge Takes His Throne\",\"verses\":[31,32,33],\"flow\":[{\"text\":\"The passage opens with glory. The Son of Man comes, the holy angels with him, and he sits on the throne of his glory. John Wesley cannot read it without feeling the weight of the scene.\",\"evidence\":[\"MAT.25.31\",\"WES25.31.01\"]},{\"quote\":\"WES25.31.01\",\"from\":1,\"to\":3},{\"text\":\"Augustine adds a thought for anyone who longs to see the Lord. He speaks about the form in which Christ will be seen.\",\"evidence\":[\"MAT.25.31\",\"AUG25.31.1.01\"]},{\"quote\":\"AUG25.31.1.01\",\"from\":2,\"to\":2},{\"text\":\"Then all the nations are gathered, and the King separates them as a shepherd separates sheep from goats, sheep on his right and goats on his left. John Calvin tells us what this separation says about the time before it.\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]},{\"quote\":\"CAL25.32.03\",\"from\":1,\"to\":1},{\"text\":\"So for now the flock is mixed, and we may stand beside someone without knowing how they will be sorted. That work belongs to the Shepherd, not to us. Ours is to follow him well.\",\"evidence\":[\"MAT.25.32\"]}]},{\"heading\":\"Come, Blessed: The Welcome\",\"verses\":[34,35,36],\"flow\":[{\"text\":\"To those on his right the King speaks first, and his opening word is come. John Chrysostom lingers over the way the gift is described.\",\"evidence\":[\"MAT.25.34\",\"CHR25.34.1.01\"]},{\"quote\":\"CHR25.34.1.01\",\"from\":1,\"to\":2},{\"text\":\"Then the King gives his reason. He was hungry, thirsty, a stranger, naked, sick, and in prison, and each time someone met the need. Albert Barnes points to the bond that lies behind this list.\",\"evidence\":[\"MAT.25.35\",\"MAT.25.36\",\"BAR25.35.01\"]},{\"quote\":\"BAR25.35.01\",\"from\":2,\"to\":2},{\"text\":\"John Gill takes one item, visiting the sick, and shows how much more it asks than a quick hello.\",\"evidence\":[\"MAT.25.36\",\"GIL25.36.02\"]},{\"quote\":\"GIL25.36.02\",\"from\":0,\"to\":0},{\"text\":\"Notice the order. The kingdom was prepared from the foundation of the world, and the deeds are named afterward. For a new believer that is good news about where the welcome comes from. It is also a call to let your faith have hands and feet.\",\"evidence\":[\"MAT.25.34\",\"MAT.25.35\"]}]},{\"heading\":\"When Did We See You?\",\"verses\":[37,38,39,40],\"flow\":[{\"text\":\"The righteous are puzzled. They do not remember ever doing these things for the King. Calvin explains why the passage lets them wonder aloud.\",\"evidence\":[\"MAT.25.37\",\"MAT.25.38\",\"MAT.25.39\",\"CAL25.37.02\"]},{\"quote\":\"CAL25.37.02\",\"from\":0,\"to\":0},{\"text\":\"The King answers that whatever was done for one of the least of these his brothers was done for him. Jamieson, Fausset and Brown pinpoint what exactly astonishes them.\",\"evidence\":[\"MAT.25.40\",\"JFB25.40.06\"]},{\"quote\":\"JFB25.40.06\",\"from\":0,\"to\":0},{\"text\":\"Barnes steps back from the scene and marvels at the Judge himself.\",\"evidence\":[\"MAT.25.40\",\"BAR25.40.02\"]},{\"quote\":\"BAR25.40.02\",\"from\":3,\"to\":3},{\"text\":\"So when someone in need crosses your path, remember whom the King says may be standing there. You do not have to feel important to serve. A meal or a visit is already seen.\",\"evidence\":[\"MAT.25.40\"]}]},{\"heading\":\"Depart, and the Two Endings\",\"verses\":[41,42,43,44,45,46],\"flow\":[{\"text\":\"On the left the words turn hard. The King says depart, and names the fire prepared for the devil and his angels. Jamieson, Fausset and Brown give voice to the King's reply, echoing the distance these people kept.\",\"evidence\":[\"MAT.25.41\",\"JFB25.41.02\"]},{\"quote\":\"JFB25.41.02\",\"from\":0,\"to\":1},{\"text\":\"The next two verses run the same list in reverse: the same needs, met by nothing. Chrysostom asks how anyone could walk past such need.\",\"evidence\":[\"MAT.25.42\",\"MAT.25.43\",\"CHR25.42-43.1.05\"]},{\"quote\":\"CHR25.42-43.1.05\",\"from\":1,\"to\":3},{\"text\":\"This group also asks when they saw him. Matthew Henry looks at the way they ask.\",\"evidence\":[\"MAT.25.44\",\"MHC25.44.01\"]},{\"quote\":\"MHC25.44.01\",\"from\":3,\"to\":5},{\"text\":\"The King's answer mirrors the first: what was not done for the least was not done for him. Henry draws out how closely Christ is tied to his people.\",\"evidence\":[\"MAT.25.45\",\"MHC25.45.01\"]},{\"quote\":\"MHC25.45.01\",\"from\":2,\"to\":4},{\"text\":\"The passage ends with two destinations, eternal punishment and eternal life. Augustine, thinking of eternal life, points to what it holds.\",\"evidence\":[\"MAT.25.46\",\"AUG25.46.1.05\"]},{\"quote\":\"AUG25.46.1.05\",\"from\":1,\"to\":2},{\"text\":\"These are sober verses. Take them as an invitation to stay awake to the people God places in front of you.\",\"evidence\":[\"MAT.25.45\",\"MAT.25.46\"]}]}],\"rabbi_road\":{\"text\":\"Now step over to a proverb. It says that whoever has pity on the poor lends to the LORD, and he will reward him. Hold that beside the King's words. In our verses the righteous are startled to learn that the hungry person they fed was tied to the King himself. The proverb puts the same truth in the language of a loan: care for the poor is lent to the LORD, and a loan is something that gets repaid. It also changes how the left-hand side looks. The need they walked past was a loan they would not make. Gill, in the passage printed below, says the repayment may come in this life or the next, and as grace, not as a debt. That fits the welcome, where the kingdom was prepared before any deed was done. Come back to the sheep, then, and see that giving to the poor is received as a gift to the King, and the reward is just as freely given.\",\"evidence\":[\"PRO.19.17\",\"MAT.25.40\",\"MAT.25.34\",\"MAT.25.45\",\"GIL19.17.02\"],\"quote\":[\"GIL19.17.02\"],\"prompt\":\"Who near you is hungry, lonely, or overlooked right now, and what one small thing could you do for them this week, remembering the King?\"},\"over_the_hill\":{\"text\":\"Our next stop is a single proverb that sets giving and closing the eyes side by side, much as the sheep and goats stand side by side here. Come and see what it promises to the open hand and what it warns to the shut eye.\",\"evidence\":[\"PRO.28.27\",\"MAT.25.45\"]}}"
+  },
+  {
+   "n": 2,
+   "cost": 0.2257,
+   "usage": {
+    "input_tokens": 52971,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4453,
+    "output_tokens_details": {
+     "thinking_tokens": 1887
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [],
+   "stats": {
+    "ai_chars": 4676,
+    "teacher_chars": 4196,
+    "ai_share": 52,
+    "teachers": 8,
+    "quotations": 12
+   },
+   "reply": "{\"title\":\"The Shepherd King and the Least of These\",\"opening\":{\"text\":\"Picture a crowd so vast that it holds every nation, all waiting to see where they will stand. That is the scene these verses set before us. The Son of Man comes in glory, a shepherd sorts sheep from goats, and the King speaks to each side. What startles is the question that decides things. It is not how clever or famous anyone was. It is what they did when someone hungry, thirsty, lonely, cold, sick, or locked up was right in front of them. In this study we will see the Judge on his throne, hear the welcome he gives, listen to the surprise on both sides, and face the sentence that follows. Let it steady you and stir you, because the passage says the King counts small kindnesses as done to him.\",\"evidence\":[\"MAT.25.31\",\"MAT.25.32\",\"MAT.25.33\",\"MAT.25.34\",\"MAT.25.35\",\"MAT.25.40\"]},\"sections\":[{\"heading\":\"The Judge Takes His Throne\",\"verses\":[31,32,33],\"flow\":[{\"text\":\"The passage opens with glory. The Son of Man comes, the holy angels with him, and he sits on the throne of his glory. John Wesley finds the scene so vivid that he can hardly read it without picturing himself standing there.\",\"evidence\":[\"MAT.25.31\",\"WES25.31.01\"]},{\"quote\":\"WES25.31.01\",\"from\":1,\"to\":3},{\"text\":\"Then all the nations are gathered, and the King separates them as a shepherd separates sheep from goats, sheep on his right and goats on his left. John Calvin tells us what this separation says about the time before it.\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]},{\"quote\":\"CAL25.32.03\",\"from\":1,\"to\":1},{\"text\":\"So for now the flock is mixed, and we may stand beside someone without knowing how they will be sorted. That work belongs to the Shepherd, not to us. Ours is to follow him well.\",\"evidence\":[\"MAT.25.32\"]}]},{\"heading\":\"Come, Blessed: The Welcome\",\"verses\":[34,35,36],\"flow\":[{\"text\":\"To those on his right the King speaks first, and his opening word is come. John Chrysostom lingers over how honoring these words are and over the way the gift is described.\",\"evidence\":[\"MAT.25.34\",\"CHR25.34.1.01\"]},{\"quote\":\"CHR25.34.1.01\",\"from\":0,\"to\":2},{\"text\":\"Then the King gives his reason. He was hungry, thirsty, a stranger, naked, sick, and in prison, and each time someone met the need. Albert Barnes points to the bond that lies behind this list.\",\"evidence\":[\"MAT.25.35\",\"MAT.25.36\",\"BAR25.35.01\"]},{\"quote\":\"BAR25.35.01\",\"from\":2,\"to\":2},{\"text\":\"John Gill takes one item, visiting the sick, and shows how much more it asks than a quick hello.\",\"evidence\":[\"MAT.25.36\",\"GIL25.36.02\"]},{\"quote\":\"GIL25.36.02\",\"from\":0,\"to\":0},{\"text\":\"Notice the order. The kingdom was prepared from the foundation of the world, and the deeds are named afterward. For a new believer that is good news about where the welcome comes from. It is also a call to let your faith have hands and feet.\",\"evidence\":[\"MAT.25.34\",\"MAT.25.35\"]}]},{\"heading\":\"When Did We See You?\",\"verses\":[37,38,39,40],\"flow\":[{\"text\":\"The righteous are puzzled. They do not remember ever doing these things for the King. Calvin reads this wonder as a lesson for us.\",\"evidence\":[\"MAT.25.37\",\"MAT.25.38\",\"MAT.25.39\",\"CAL25.37.02\"]},{\"quote\":\"CAL25.37.02\",\"from\":0,\"to\":0},{\"text\":\"The King answers that whatever was done for one of the least of these his brothers was done for him. Jamieson, Fausset and Brown pinpoint what exactly astonishes the righteous.\",\"evidence\":[\"MAT.25.40\",\"JFB25.40.06\"]},{\"quote\":\"JFB25.40.06\",\"from\":0,\"to\":0},{\"text\":\"So when someone in need crosses your path, remember whom the King says may be standing there. You do not have to feel important to serve. A meal or a visit is already seen.\",\"evidence\":[\"MAT.25.40\"]}]},{\"heading\":\"Depart, and the Two Endings\",\"verses\":[41,42,43,44,45,46],\"flow\":[{\"text\":\"On the left the words turn hard. The King says depart, and names the fire prepared for the devil and his angels. Jamieson, Fausset and Brown give voice to the King's reply, echoing the distance these people kept.\",\"evidence\":[\"MAT.25.41\",\"JFB25.41.02\"]},{\"quote\":\"JFB25.41.02\",\"from\":0,\"to\":1},{\"text\":\"The next two verses run the same list in reverse: the same needs, met by nothing. Chrysostom asks whether such suffering would not melt even an enemy's heart.\",\"evidence\":[\"MAT.25.42\",\"MAT.25.43\",\"CHR25.42-43.1.05\"]},{\"quote\":\"CHR25.42-43.1.05\",\"from\":0,\"to\":3},{\"text\":\"This group also asks when they saw him. Matthew Henry looks at the way they ask.\",\"evidence\":[\"MAT.25.44\",\"MHC25.44.01\"]},{\"quote\":\"MHC25.44.01\",\"from\":3,\"to\":5},{\"text\":\"The King's answer mirrors the first: what was not done for the least was not done for him. Henry draws out how closely Christ is tied to his people.\",\"evidence\":[\"MAT.25.45\",\"MHC25.45.01\"]},{\"quote\":\"MHC25.45.01\",\"from\":2,\"to\":4},{\"text\":\"The passage ends with two destinations, eternal punishment and eternal life. Augustine, thinking of eternal life, points to what it holds.\",\"evidence\":[\"MAT.25.46\",\"AUG25.46.1.05\"]},{\"quote\":\"AUG25.46.1.05\",\"from\":1,\"to\":2},{\"text\":\"These are sober verses. Take them as an invitation to stay awake to the people God places in front of you.\",\"evidence\":[\"MAT.25.45\",\"MAT.25.46\"]}]}],\"rabbi_road\":{\"text\":\"Now step over to a proverb. It says that whoever has pity on the poor lends to the LORD, and he will reward him. Hold that beside the King's words. In our verses the righteous are startled to learn that the hungry person they fed was tied to the King himself. The proverb puts the same truth in the language of a loan: care for the poor is lent to the LORD, and a loan is something that gets repaid. It also changes how the left-hand side looks. The need they walked past was a loan they would not make. Gill, in the passage printed below, says the repayment may come in this life or the next, and as grace, not as a debt. That fits the welcome, where the kingdom was prepared before any deed was done. Come back to the sheep, then, and see that giving to the poor is received as a gift to the King, and the reward is just as freely given.\",\"evidence\":[\"PRO.19.17\",\"MAT.25.40\",\"MAT.25.34\",\"MAT.25.45\",\"GIL19.17.02\"],\"quote\":[\"GIL19.17.02\"],\"prompt\":\"Who near you is hungry, lonely, or overlooked right now, and what one small thing could you do for them this week, remembering the King?\"},\"over_the_hill\":{\"text\":\"Our next stop is a single proverb that sets giving and closing the eyes side by side, much as the sheep and goats stand side by side here. Come and see what it promises to the open hand and what it warns to the shut eye.\",\"evidence\":[\"PRO.28.27\"]}}"
+  }
+ ],
+ "spent": 0.6574,
+ "result": "passed",
+ "critic": {
+  "cost": 0.0479,
+  "usage": {
+   "input_tokens": 8585,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1478,
+   "output_tokens_details": {
+    "thinking_tokens": 1469
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "notes": []
+ }
+}

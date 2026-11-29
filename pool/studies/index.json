@@ -449,9 +449,45 @@
   "MAT.25.31-46": {
    "title": "The judgment of the nations",
    "unit_status": "approved",
-   "studies": [],
+   "studies": [
+    {
+     "key": "ET",
+     "title": "The Shepherd King and the Least of These",
+     "shape": "themed",
+     "scope": "Matthew 25:31-46",
+     "verses": [
+      31,
+      46
+     ],
+     "status": "pending",
+     "approver": null,
+     "approved_at": null,
+     "frame_version": "frame_v2",
+     "renderer": "study_themed_v1",
+     "fingerprints": {
+      "source": "3f77daccffdb4d802d26c52732a8feeac26807de508e8dc2c89202e4db40dddc",
+      "pieces": "ebb587501fa4cc8004653e06edc2993e69a152dad4901b735e7219b584ed3e18",
+      "frame": "fd15c206ff43edbe72c1ed6b35c0365879620fb9ca03885f384f380cae2c8aa8"
+     },
+     "report": "pool/studies/mat25-31-46/diagnostic-mat25-31-46-public.json",
+     "files": {
+      "plan": {
+       "path": "pool/studies/mat25-31-46/plan-mat25-31-46-study-ET.json",
+       "sha256": "828618c13e7733a999c0f7cf752b604d031ae8c33c332702a9bb4846cc4997ed"
+      },
+      "page_content": {
+       "path": "pool/studies/mat25-31-46/page-mat25-31-46-study-ET.json",
+       "sha256": "a46da09fc42e8c1297d58c337953741175af4c5282c66c05e3ba05332d196125"
+      },
+      "page_html": {
+       "path": "pool/studies/mat25-31-46/study-mat25-31-46-ET.html",
+       "sha256": "ac7197bc72abbe0190c65d62afd178635ff53fce19c7dc7bf34f8fb496b05f15"
+      }
+     }
+    }
+   ],
    "approved": 0,
-   "pending": 0
+   "pending": 1
   },
   "MRK.13.32-37": {
    "title": "Watch",
