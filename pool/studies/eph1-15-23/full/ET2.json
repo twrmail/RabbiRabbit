@@ -1,0 +1,219 @@
+{
+ "schema": "study_themed_v1",
+ "model": "claude-sonnet-5-5",
+ "built": "2026-11-29T08:35:30Z",
+ "destinations": {
+  "road": "Isaiah 11:2",
+  "hill": "Isaiah 61:1"
+ },
+ "profile": "free",
+ "study": {
+  "title": "Eyes Opened to the Power at Work in You",
+  "opening": {
+   "text": "Picture someone who loves you sitting down to pray. They don't ask for an easier week or a bit more comfort. They ask that you would really see. These verses are that prayer. They tell us of thanks for a people's faith in the Lord Jesus and love toward all the saints. Then they turn to a longing that these believers would know God more deeply, grasp the hope they have been called to, see the riches of the inheritance, and feel the greatness of the power at work in those who believe. That power raised Christ and set him over everything for the sake of his people. If you are new to following Jesus, this is a good place to learn what to ask for and what to expect.",
+   "evidence": [
+    "EPH.1.15",
+    "EPH.1.16",
+    "EPH.1.17",
+    "EPH.1.19",
+    "EPH.1.23"
+   ]
+  },
+  "sections": [
+   {
+    "heading": "Thanks, and a Prayer That Keeps On",
+    "verses": [
+     15,
+     16
+    ],
+    "flow": [
+     {
+      "text": "The passage opens with gratitude. News has reached the writer of faith in the Lord Jesus and love toward all the saints, and the response is thanks and prayer that does not let up. John Chrysostom is struck by how wide this care reaches. He sees a heart carrying whole cities and peoples, and giving thanks as if the blessing were its own.",
+      "evidence": [
+       "EPH.1.15",
+       "EPH.1.16",
+       "CHR1.15-16.1.01"
+      ]
+     },
+     {
+      "quote": "CHR1.15-16.1.01",
+      "from": 0,
+      "to": 1
+     },
+     {
+      "text": "Notice that thanksgiving is not where the prayer ends. A good beginning is cause for joy, but it is also a reason to keep asking. John Calvin explains why even a healthy start needs a prayer behind it.",
+      "evidence": [
+       "EPH.1.16",
+       "CAL1.16.01"
+      ]
+     },
+     {
+      "quote": "CAL1.16.01",
+      "from": 2,
+      "to": 5
+     },
+     {
+      "text": "That is a gentle word for a new believer. You do not have to feel you have arrived. There is more ahead, and the prayer that follows tells us what it is.",
+      "evidence": [
+       "EPH.1.16",
+       "EPH.1.17"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Seeing Hope, Inheritance and Power",
+    "verses": [
+     17,
+     18,
+     19
+    ],
+    "flow": [
+     {
+      "text": "The prayer asks the God of our Lord Jesus Christ, the Father of glory, to give a spirit of wisdom and revelation in knowing him. It asks that the eyes of your heart be enlightened. Seeing is treated as a gift to be received, not a skill to be mastered. John Calvin puts it plainly.",
+      "evidence": [
+       "EPH.1.17",
+       "EPH.1.18",
+       "CAL1.17.04"
+      ]
+     },
+     {
+      "quote": "CAL1.17.04",
+      "from": 2,
+      "to": 4
+     },
+     {
+      "text": "Once the eyes are open, three things are named for them to see. The first is the hope of his calling. Matthew Henry begins with that word calling and shows what it means for ordinary life.",
+      "evidence": [
+       "EPH.1.18",
+       "MHC1.18.02"
+      ]
+     },
+     {
+      "quote": "MHC1.18.02",
+      "from": 3,
+      "to": 7
+     },
+     {
+      "text": "Then come the riches of the glory of his inheritance in the saints, and the exceeding greatness of his power toward us who believe. Albert Barnes shows how much that power covers. It is not one single moment but a whole story, from the first turning to Christ to the final inheritance.",
+      "evidence": [
+       "EPH.1.18",
+       "EPH.1.19",
+       "BAR1.19.03"
+      ]
+     },
+     {
+      "quote": "BAR1.19.03",
+      "from": 1,
+      "to": 6
+     },
+     {
+      "text": "So when your faith feels small, remember that it is not resting on your own strength. The verse says this power is toward us who believe.",
+      "evidence": [
+       "EPH.1.19"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The Christ Who Is Over All and Joined to You",
+    "verses": [
+     20,
+     21,
+     22,
+     23
+    ],
+    "flow": [
+     {
+      "text": "How can we measure a power we cannot see in ourselves? The passage points us to Christ. This is the power worked in him when he was raised from the dead and seated at God's right hand in the heavenly places. Albert Barnes lets us feel how real that moment was.",
+      "evidence": [
+       "EPH.1.20",
+       "BAR1.20.01"
+      ]
+     },
+     {
+      "quote": "BAR1.20.01",
+      "from": 3,
+      "to": 6
+     },
+     {
+      "text": "The verses do not stop at the empty grave. He is placed far above all rule, authority, power, dominion and every name that is named, now and in the age to come. Matthew Henry sums up what that exaltation means.",
+      "evidence": [
+       "EPH.1.21",
+       "MHC1.21.01"
+      ]
+     },
+     {
+      "quote": "MHC1.21.01",
+      "from": 2,
+      "to": 3
+     },
+     {
+      "text": "Next, all things are put under his feet and he is given as head over all things for the assembly. John Chrysostom is amazed at where the church is placed by this.",
+      "evidence": [
+       "EPH.1.22",
+       "CHR1.22.1.04"
+      ]
+     },
+     {
+      "quote": "CHR1.22.1.04",
+      "from": 0,
+      "to": 1
+     },
+     {
+      "text": "The passage ends with a picture of belonging: the assembly is his body, the fullness of him who fills all in all. The Jamieson, Fausset and Brown commentary insists that this is real and not just a figure of speech.",
+      "evidence": [
+       "EPH.1.23",
+       "JFB1.23.01"
+      ]
+     },
+     {
+      "quote": "JFB1.23.01",
+      "from": 2,
+      "to": 4
+     },
+     {
+      "text": "The one who rules everything is the one you are joined to. That is a sure place to stand on your first day or your thousandth.",
+      "evidence": [
+       "EPH.1.22",
+       "EPH.1.23"
+      ]
+     }
+    ]
+   }
+  ],
+  "rabbi_road": {
+   "text": "Take a short walk back to Isaiah. There the Lord's Spirit rests on someone, and the Spirit is named as wisdom and understanding, counsel and might, knowledge and the fear of the LORD. Set beside our passage, that list shows something easy to miss. The spirit of wisdom and revelation that is prayed for in these verses is not a private trick for clever believers. John Gill reads Isaiah as speaking of Christ, and says Christ imparts wisdom, knowledge and understanding to his people. Matthew Henry hears the same: treasures of wisdom hidden in him, and he made to us wisdom. And notice that wisdom sits next to might in Isaiah, just as the prayer in Ephesians pairs sight with power. Henry says the might was given so that he would not fail or be discouraged. Coming back, the prayer sounds different. You are asking for a share in what rests on Christ himself, and his strength is joined to his wisdom.",
+   "evidence": [
+    "ISA.11.2",
+    "EPH.1.17",
+    "EPH.1.19",
+    "GIL11.2.04",
+    "MHC11.2.04"
+   ],
+   "quote": [
+    "GIL11.2.04",
+    "MHC11.2.04"
+   ],
+   "prompt": "Where do you most need wisdom right now, and what would it look like to ask the Father of glory for it today?"
+  },
+  "over_the_hill": {
+   "text": "Next we climb to a voice that says the Lord's Spirit is on him. He has been anointed to bring good news to the humble, to bind up the broken hearted, and to proclaim freedom to the captives. If Ephesians shows us great power, Isaiah shows us where that kind of help meets people: in the broken and bound places. Come and see.",
+   "evidence": [
+    "ISA.61.1"
+   ]
+  }
+ },
+ "critic": {
+  "model": "claude-sonnet-5-5",
+  "notes": [
+   {
+    "where": "rabbi_road",
+    "issue": "The closing claim that the Ephesians prayer is \"asking for a share in what rests on Christ himself\" is the AI's own link, not something Gill or Henry says. Neither teacher connects Isaiah 11:2 to Ephesians 1:17, and Calvin treats the \"spirit of wisdom and revelation\" as the grace the Spirit gives, not as a share in the Messiah's endowment. It is stated as a conclusion drawn from the teachers.",
+    "severity": "minor"
+   }
+  ],
+  "ok": true,
+  "raw": null
+ }
+}

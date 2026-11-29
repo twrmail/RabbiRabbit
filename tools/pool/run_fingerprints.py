@@ -26,9 +26,12 @@ def tamper_tests(plan, pool, gaps, req, rep, page=None):
     t('piece offset moved by one', pool2=p3)
     pl = copy.deepcopy(plan); vk = next(iter(pl['verses'])); pl['verses'][vk][0]['role'] = 'warning' if pl['verses'][vk][0]['role'] != 'warning' else 'context'
     t('a role changed (frame changes)', plan2=pl)
-    pl = copy.deepcopy(plan); vk = next(k for k, l in pl['verses'].items() if len(l) > 1); pl['verses'][vk][0], pl['verses'][vk][1] = pl['verses'][vk][1], pl['verses'][vk][0]
+    pl = copy.deepcopy(plan); vk = next((k for k, l in pl['verses'].items() if len(l) > 1), None)
+    if vk is not None: pl['verses'][vk][0], pl['verses'][vk][1] = pl['verses'][vk][1], pl['verses'][vk][0]
+    else:   # a plan with one piece per verse (a themed study can file each quotation under its own verse): swap across two verses
+        a, b = [k for k, l in pl['verses'].items() if l][:2]; pl['verses'][a][0], pl['verses'][b][0] = pl['verses'][b][0], pl['verses'][a][0]
     t('two pieces swapped in order', plan2=pl)
-    pl = copy.deepcopy(plan); vk = next((k for k, l in pl['verses'].items() if len(l) > 2), None) or next(k for k, l in pl['verses'].items() if len(l) > 1); pl['verses'][vk].pop()  # a plan with two per verse: the removal also trips V11, still a block
+    pl = copy.deepcopy(plan); vk = next((k for k, l in pl['verses'].items() if len(l) > 2), None) or next((k for k, l in pl['verses'].items() if len(l) > 1), None) or next(k for k, l in pl['verses'].items() if l); pl['verses'][vk].pop()  # a plan with two per verse: the removal also trips V11, still a block
     t('a piece removed', plan2=pl)
     r2 = copy.deepcopy(rep); r2['source_fingerprint_sha256'] = '0' * 64
     t('a source file hash changed', rep2=r2)

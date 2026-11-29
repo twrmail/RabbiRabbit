@@ -1,0 +1,99 @@
+{
+ "schema": "themed_study_run_v1",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-29T08:36:57Z",
+ "destinations": {
+  "road": "Proverbs 19:17",
+  "hill": "Proverbs 28:27"
+ },
+ "key": "ET2",
+ "set": "mat25-31-46",
+ "attempts": [
+  {
+   "n": 1,
+   "cost": 0.2702,
+   "usage": {
+    "input_tokens": 50071,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 8000,
+    "output_tokens_details": {
+     "thinking_tokens": 8000
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [
+    [
+     "F1",
+     "reply was not JSON"
+    ]
+   ],
+   "stats": {},
+   "reply": ""
+  },
+  {
+   "n": 2,
+   "cost": 0.2703,
+   "usage": {
+    "input_tokens": 50116,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 8000,
+    "output_tokens_details": {
+     "thinking_tokens": 7199
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [
+    [
+     "F1",
+     "reply was not JSON"
+    ]
+   ],
+   "stats": {},
+   "reply": "{\"title\":\"The King, the Flock, and the Least of These\",\"opening\":{\"text\":\"Picture the end of everything. Every nation is gathered, and one King sits on a throne of glory. He sorts the people the way a shepherd sorts his animals, and then he speaks to each group. What he says is not about clever answers or big religious moments. It is about a hungry person fed, a stranger welcomed, a prisoner visited. This passage is about the day of judgment, and it shows that how we treat the needy is bound up with how we stand before the King.\",\"evidence\":[\"MAT.25.31\",\"MAT.25.32\",\"MAT.25.40\",\"MAT.25.46\"]},\"sections\":[{\"heading\":\"The King Takes His Seat\",\"verses\":[31,32,33],\"flow\":[{\"text\":\"These verses tell us that the Son of Man comes in his glory, with all the holy angels, and sits on the throne of his glory. John Wesley reads the scene and is plainly moved by it, as though he could picture himself standing before that very court.\",\"evidence\":[\"MAT.25.31\",\"WES25.31.01\"]},{\"quote\":\"WES25.31.01\",\"from\":1,\"to\":3},{\"text\":\"Then the nations are gathered, and the King separates people as a shepherd separates sheep from goats. The sheep go on his right hand and the goats on the left. John Calvin tells us what this separation means for the time before it happens.\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]},{\"quote\":\"CAL25.32.03\",\"from\":1,\"to\":2},{\"text\":\"If the church ever looks messy to you, with real believers and shaky ones side by side, this picture is a comfort. The sorting is not left to us. A day is coming when the King does it himself.\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\"]}]},{\"heading\":\"Come, Blessed: An Inheritance Prepared\",\"verses\":[34,35,36],\"flow\":[{\"text\":\"The King turns first to those on his right with a warm invitation. They are to come, blessed of his Father, and inherit a kingdom prepared for them from the foundation of the world. John Chrysostom lingers over these words, and what he draws out is a welcome.\",\"evidence\":[\"MAT.25.34\",\"CHR25.34.1.01\"]},{\"quote\":\"CHR25.34.1.01\",\"from\":0,\"to\":2},{\"text\":\"Then the King gives his reasons, and they are plain and everyday. He was"
+  },
+  {
+   "n": 3,
+   "cost": 0.2728,
+   "usage": {
+    "input_tokens": 50918,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 8000,
+    "output_tokens_details": {
+     "thinking_tokens": 7892
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [
+    [
+     "F1",
+     "reply was not JSON"
+    ]
+   ],
+   "stats": {},
+   "reply": "{\"title\":\"The King, the Flock, and the Least of These\",\"opening\":{\"text\":\"Picture the end of everything. All the nations are gathered, and a King sits on a throne of glory. He sorts people the way a shepherd sorts sheep from goats, and then he speaks to each group. What he talks about is not clever answers or grand religious mo"
+  }
+ ],
+ "spent": 0.8133,
+ "result": "failed"
+}

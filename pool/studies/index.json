@@ -48,9 +48,45 @@
   "EPH.1.15-23": {
    "title": "Paul's thanksgiving and prayer",
    "unit_status": "approved",
-   "studies": [],
+   "studies": [
+    {
+     "key": "ET2",
+     "title": "Eyes Opened to the Power at Work in You",
+     "shape": "themed",
+     "scope": "Ephesians 1:15-23",
+     "verses": [
+      15,
+      23
+     ],
+     "status": "pending",
+     "approver": null,
+     "approved_at": null,
+     "frame_version": "frame_v2",
+     "renderer": "study_themed_v1",
+     "fingerprints": {
+      "source": "8aeb4c2a39710c78ae7f6de3d06aecf37dacbbfaa995de6a67a8155ea18e21e6",
+      "pieces": "750d1eef9b47dac9687d2288ab8be72e4396445c6d10277efb447cafc3a5a8cd",
+      "frame": "59d0d42d6d3924d0b54b7684582760db2412900f60cf57520d8239f4643b5f0d"
+     },
+     "report": "pool/studies/eph1-15-23/diagnostic-eph1-15-23-public.json",
+     "files": {
+      "plan": {
+       "path": "pool/studies/eph1-15-23/plan-eph1-15-23-study-ET2.json",
+       "sha256": "a5a41ad17653557aada76bfae16b9eb203bac61956b89ca3f2faf206b92dc8eb"
+      },
+      "page_content": {
+       "path": "pool/studies/eph1-15-23/page-eph1-15-23-study-ET2.json",
+       "sha256": "e1281b2a82849951500a9e9b064694af01eaa6948c0b20bc90c22b03c88e62bb"
+      },
+      "page_html": {
+       "path": "pool/studies/eph1-15-23/study-eph1-15-23-ET2.html",
+       "sha256": "574895e23ad80b87aee6bf55d007eb15476cb352707be73b74832383a20eb923"
+      }
+     }
+    }
+   ],
    "approved": 0,
-   "pending": 0
+   "pending": 1
   },
   "JHN.3.16-21": {
    "title": "God so loved the world",
