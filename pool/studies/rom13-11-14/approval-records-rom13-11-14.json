@@ -17,5 +17,24 @@
   "accepted_gaps": [],
   "gaps_at_creation": [],
   "note": "Romans 13:11-14 study ET, Wake Up, Get Dressed, Walk Out: Putting On the Lord Jesus"
+ },
+ "ET2": {
+  "approver": null,
+  "timestamp": null,
+  "status": "pending",
+  "fingerprints": {
+   "source": "e5a73a2a7599197bc3e68a0f3a045d3ce69a4c1a8aa42f6db895ce83d1a33c3b",
+   "pieces": "68b5f0d30b5f84515d0de9df74310596a8b8f738171604435d6bbe6b75c8a6f6",
+   "frame": "be814eae768c9d0842f6d910a6ef778a5a69d647dc4b42112e35c7efbdc8f2a0"
+  },
+  "frame_version": "frame_v2",
+  "build": "public",
+  "validator": {
+   "passed": true,
+   "build": "public"
+  },
+  "accepted_gaps": [],
+  "gaps_at_creation": [],
+  "note": "Romans 13:11-14 study ET2, Dressed for the Morning"
  }
 }

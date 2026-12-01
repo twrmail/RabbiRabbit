@@ -15,5 +15,22 @@
   "tamper": "13/13",
   "frame": "frame_v2",
   "status": "pending"
+ },
+ "ET2": {
+  "title": "When Did We See You?",
+  "validator": true,
+  "rejections": [],
+  "checks": [],
+  "stats": {
+   "ai_chars": 4260,
+   "teacher_chars": 3351,
+   "ai_share": 55,
+   "teachers": 6,
+   "quotations": 11
+  },
+  "ai_share": "55%",
+  "tamper": "13/13",
+  "frame": "frame_v2",
+  "status": "pending"
  }
 }

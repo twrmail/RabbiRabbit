@@ -15,5 +15,22 @@
   "tamper": "13/13",
   "frame": "frame_v2",
   "status": "pending"
+ },
+ "ET2": {
+  "title": "Dressed for the Morning",
+  "validator": true,
+  "rejections": [],
+  "checks": [],
+  "stats": {
+   "ai_chars": 6346,
+   "teacher_chars": 7041,
+   "ai_share": 47,
+   "teachers": 7,
+   "quotations": 10
+  },
+  "ai_share": "47%",
+  "tamper": "13/13",
+  "frame": "frame_v2",
+  "status": "pending"
  }
 }

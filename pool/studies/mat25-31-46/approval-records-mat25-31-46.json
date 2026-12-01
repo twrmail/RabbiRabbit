@@ -17,5 +17,24 @@
   "accepted_gaps": [],
   "gaps_at_creation": [],
   "note": "Matthew 25:31-46 study ET, The Shepherd King and the Least of These"
+ },
+ "ET2": {
+  "approver": null,
+  "timestamp": null,
+  "status": "pending",
+  "fingerprints": {
+   "source": "3f77daccffdb4d802d26c52732a8feeac26807de508e8dc2c89202e4db40dddc",
+   "pieces": "8e947ed0e542b18c84c606dcd43c2249ed427b0be51ea0890d4f28918e579d67",
+   "frame": "0bb3bc84df6ff7a1ad0d3fa8fc040ba3adc478ffa76f50b0652ca4c75c749bf1"
+  },
+  "frame_version": "frame_v2",
+  "build": "public",
+  "validator": {
+   "passed": true,
+   "build": "public"
+  },
+  "accepted_gaps": [],
+  "gaps_at_creation": [],
+  "note": "Matthew 25:31-46 study ET2, When Did We See You?"
  }
 }

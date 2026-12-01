@@ -484,10 +484,45 @@
        "sha256": "ac7197bc72abbe0190c65d62afd178635ff53fce19c7dc7bf34f8fb496b05f15"
       }
      }
+    },
+    {
+     "key": "ET2",
+     "title": "When Did We See You?",
+     "shape": "themed",
+     "scope": "Matthew 25:31-46",
+     "verses": [
+      31,
+      46
+     ],
+     "status": "pending",
+     "approver": null,
+     "approved_at": null,
+     "frame_version": "frame_v2",
+     "renderer": "study_themed_v1",
+     "fingerprints": {
+      "source": "3f77daccffdb4d802d26c52732a8feeac26807de508e8dc2c89202e4db40dddc",
+      "pieces": "8e947ed0e542b18c84c606dcd43c2249ed427b0be51ea0890d4f28918e579d67",
+      "frame": "0bb3bc84df6ff7a1ad0d3fa8fc040ba3adc478ffa76f50b0652ca4c75c749bf1"
+     },
+     "report": "pool/studies/mat25-31-46/diagnostic-mat25-31-46-public.json",
+     "files": {
+      "plan": {
+       "path": "pool/studies/mat25-31-46/plan-mat25-31-46-study-ET2.json",
+       "sha256": "35af072294c365987e8cbc369f2bd9a031bbc523ac6c673af716d4241b212518"
+      },
+      "page_content": {
+       "path": "pool/studies/mat25-31-46/page-mat25-31-46-study-ET2.json",
+       "sha256": "a8f9a08720f73d4103cf4839afb775c1dca601eb060a691f0dd3b443e315e236"
+      },
+      "page_html": {
+       "path": "pool/studies/mat25-31-46/study-mat25-31-46-ET2.html",
+       "sha256": "88150a624a0115c289aa399dade58d89917789e30805bb9f137687172ffa54fd"
+      }
+     }
     }
    ],
    "approved": 0,
-   "pending": 1
+   "pending": 2
   },
   "MRK.13.32-37": {
    "title": "Watch",
@@ -570,10 +605,45 @@
        "sha256": "22a2146a7dc5cba48d79055e33c76a13d03f8b3e6c0addfb705b5fd38e2845fd"
       }
      }
+    },
+    {
+     "key": "ET2",
+     "title": "Dressed for the Morning",
+     "shape": "themed",
+     "scope": "Romans 13:11-14",
+     "verses": [
+      11,
+      14
+     ],
+     "status": "pending",
+     "approver": null,
+     "approved_at": null,
+     "frame_version": "frame_v2",
+     "renderer": "study_themed_v1",
+     "fingerprints": {
+      "source": "e5a73a2a7599197bc3e68a0f3a045d3ce69a4c1a8aa42f6db895ce83d1a33c3b",
+      "pieces": "68b5f0d30b5f84515d0de9df74310596a8b8f738171604435d6bbe6b75c8a6f6",
+      "frame": "be814eae768c9d0842f6d910a6ef778a5a69d647dc4b42112e35c7efbdc8f2a0"
+     },
+     "report": "pool/studies/rom13-11-14/diagnostic-rom13-11-14-public.json",
+     "files": {
+      "plan": {
+       "path": "pool/studies/rom13-11-14/plan-rom13-11-14-study-ET2.json",
+       "sha256": "3cf4b1e5b3d33c2c4ddcc4ea663c2178888f1b82ff7aa41b66d5b2dfd2fd0216"
+      },
+      "page_content": {
+       "path": "pool/studies/rom13-11-14/page-rom13-11-14-study-ET2.json",
+       "sha256": "f514e9ee51438b68b67ff28922958190a60058058364a96b489c9d1d92fc0bf6"
+      },
+      "page_html": {
+       "path": "pool/studies/rom13-11-14/study-rom13-11-14-ET2.html",
+       "sha256": "f6497cde23a302557168f96f202a9fdd41f0e4863a5c54f75a673aff42dfefa5"
+      }
+     }
     }
    ],
    "approved": 0,
-   "pending": 1
+   "pending": 2
   }
  }
 }

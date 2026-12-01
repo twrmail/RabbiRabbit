@@ -1,0 +1,150 @@
+{
+ "schema": "themed_study_run_v1",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-12-01T15:03:54Z",
+ "destinations": {
+  "road": "Proverbs 19:17",
+  "hill": "Proverbs 28:27"
+ },
+ "key": "ET2",
+ "set": "mat25-31-46",
+ "attempts": [
+  {
+   "n": 1,
+   "cost": 0.5115,
+   "usage": {
+    "input_tokens": 50507,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 24000,
+    "output_tokens_details": {
+     "thinking_tokens": 22984
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [
+    [
+     "F1",
+     "reply was cut off at the length allowance (thinking used most of it); write it more briefly"
+    ]
+   ],
+   "stats": {},
+   "reply": "{\"title\":\"When Did We See You?\",\"opening\":{\"text\":\"Two groups stand before the King, and both ask the same startled question: when did we ever see you? One group is astonished to be thanked. The other is astonished to be charged. This passage describes the day the Son of Man comes in glory, the nations are gathered, and a shepherd's sorting is carried out. What settles it is not what we might guess. It is how people treated the hungry, the thirsty, the stranger, the naked, the sick and the prisoner. The passage says the King counts all of that as done to him. The question to carry through is this: where has the King been standing all along, and have we been looking?\",\"evidence\":[\"MAT.25.31\",\"MAT.25.32\",\"MAT.25.37\",\"MAT.25.40\",\"MAT.25.44\",\"MAT.25.45\"]},\"sections\":[{\"heading\":\"The throne, the gathering, the sorting\",\"verses\":[31,32,33],\"flow\":[{\"text\":\"The passage begins far above the street. The Son of Man comes in his glory with all the holy angels, and he sits on the throne of his glory. Wesley admits what the scene does to a reader:\",\"evidence\":[\"MAT.25.31\",\"WES25.31.01\"]},{\"quote\":\"WES25.31.01\",\"from\":3,\"to\":3},{\"text\":\"All the nations are gathered before him. Taken as it stands, the circle could hardly be wider, and Henry reads it just that way, as a general judgment:\",\"evidence\":[\"MAT.25.32\",\"MHC25.32.01\"]},{\"quote\":\"MHC25.32.01\",\"from\":2,\"to\":3},{\"text\":\"Here the words leave a question open: who exactly is in view in the scene that follows? Jamieson, Fausset and Brown see that what is described does not meet the case of every person. Yet they will not shrink the whole judgment down to this one picture.\",\"evidence\":[\"MAT.25.32\",\"JFB25.32.04\"]},{\"quote\":\"JFB25.32.04\",\"from\":0,\"to\":1},{\"text\":\"Set side by side, Henry hears one wide gathering, while Jamieson, Fausset and Brown hear this picture as one view of a larger judgment. The text itself says all the nations and sorts them by one measure, and I leave the rest open. Then comes the shepherd's work: sheep to the right hand, goats to the left. Calvin looks at what that says about today:\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]},{\"quote\":\"CAL25.32.03\",\"from\":1,\"to\":1},{\"text\":\"Here is a thought to carry. If the separation is delayed until that day, the sorting is not our job now. The passage is not a license to sort the people around us. It is a summons to look hard at what we ourselves are doing.\",\"evidence\":[\"MAT.25.33\",\"CAL25.32.03\"]}]},{\"heading\":\"Blessed, and heir\",\"verses\":[34,35,36],\"flow\":[{\"text\":\"The King turns first to those on his right with one of the warmest sentences in the book: come, blessed of my Father, inherit the kingdom prepared for you from the foundation of the world. Chrys"
+  },
+  {
+   "n": 2,
+   "cost": 0.2906,
+   "usage": {
+    "input_tokens": 51589,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 9056,
+    "output_tokens_details": {
+     "thinking_tokens": 6398
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [
+    [
+     "T5",
+     "section 3 item 4: quotation of 1 sentences, 1654 characters (max 6, 1300)"
+    ],
+    [
+     "T7",
+     "section 4 item 4: the quotation starts mid-thought ('For though He that came to thee had been' leans on the sentence before)"
+    ],
+    [
+     "W2",
+     "over_the_hill: evidence ['MAT.25.44'] not allowed here"
+    ]
+   ],
+   "stats": {
+    "ai_chars": 4762,
+    "teacher_chars": 4813,
+    "ai_share": 49,
+    "teachers": 7,
+    "quotations": 11
+   },
+   "reply": "{\"title\":\"When Did We See You?\",\"opening\":{\"text\":\"Two groups stand before the King, and both ask the same startled question: when did we ever see you? One group is astonished to be thanked. The other is astonished to be charged. This passage is about the day the Son of Man comes in glory, the nations are gathered, and a shepherd sorts sheep from goats. What the King weighs is plain and small: food for the hungry, drink for the thirsty, a welcome for the stranger, clothes, a visit to the sick and the imprisoned. He counts all of it as done to him. The question to carry through is this: where has the King been standing all along, and have we been looking?\",\"evidence\":[\"MAT.25.31\",\"MAT.25.32\",\"MAT.25.37\",\"MAT.25.40\",\"MAT.25.44\",\"MAT.25.45\"]},\"sections\":[{\"heading\":\"The throne and the sorting\",\"verses\":[31,32,33],\"flow\":[{\"text\":\"The scene opens far above any street. The Son of Man comes in his glory with all the holy angels and sits on the throne of his glory. Wesley feels the weight of it as a reader:\",\"evidence\":[\"MAT.25.31\",\"WES25.31.01\"]},{\"quote\":\"WES25.31.01\",\"from\":3,\"to\":3},{\"text\":\"All the nations are gathered and divided like sheep and goats, sheep on the right hand, goats on the left. Calvin asks what the waiting tells us about the present:\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]},{\"quote\":\"CAL25.32.03\",\"from\":1,\"to\":1},{\"text\":\"Put these side by side and here is a thought to carry: until that day the flock is mixed, so sorting people is not our work now. The passage hands us no list of who is a goat. It asks what we are doing with the days before the sorting.\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]}]},{\"heading\":\"Come, inherit\",\"verses\":[34,35,36],\"flow\":[{\"text\":\"The King turns first to the right hand, and his first word is welcome: blessed of my Father, inherit the kingdom prepared for you from the foundation of the world. Chrysostom lingers on the word inherit:\",\"evidence\":[\"MAT.25.34\",\"CHR25.34.1.01\"]},{\"quote\":\"CHR25.34.1.01\",\"from\":0,\"to\":2},{\"text\":\"Then comes the reason, and a new believer may stumble here. I was hungry and you fed me, thirsty and you gave me drink, a stranger and you took me in, naked and you clothed me, sick and you visited me, in prison and you came. Does the kingdom go to those who did enough good? Henry answers that the deeds are evidence, not a price:\",\"evidence\":[\"MAT.25.35\",\"MAT.25.36\",\"MHC25.35-36.01\"]},{\"quote\":\"MHC25.35-36.01\",\"from\":2,\"to\":2},{\"text\":\"Hold the two together. The kingdom was prepared for them before they did anything, and what they did shows whose they are. Notice too how ordinary the list is: bread, water, an open door, a coat, a visit.\",\"evidence\":[\"MAT.25.34\",\"MAT.25.35\",\"MAT.25.36\",\"MHC25.35-36.01\",\"CHR25.34.1.01\"]}]},{\"heading\":\"When did we see you?\",\"verses\":[37,38,39,40],\"flow\":[{\"text\":\"The righteous are surprised. They remember no moment of serving the King, only hungry people. Henry hears humility in it, and a lesson about where Christ is found:\",\"evidence\":[\"MAT.25.37\",\"MAT.25.38\",\"MAT.25.39\",\"MHC25.37-39.03\"]},{\"quote\":\"MHC25.37-39.03\",\"from\":5,\"to\":7},{\"text\":\"The King answers that whatever they did to one of the least of these my brothers, they did to him. Who are these brothers? The words leave room, and two teachers read them differently. Gill holds to believers, while still saying charity is owed to everyone:\",\"evidence\":[\"MAT.25.40\",\"GIL25.40.03\"]},{\"quote\":\"GIL25.40.03\",\"from\":0,\"to\":0},{\"text\":\"Barnes opens the door a little wider:\",\"evidence\":[\"MAT.25.40\",\"BAR25.40.02\"]},{\"quote\":\"BAR25.40.02\",\"from\":0,\"to\":1},{\"text\":\"I will not settle that for you. But notice what the passage asks first: a person in front of us. Nobody in the scene is asked to feel something large. They are asked about bread and a visit.\",\"evidence\":[\"MAT.25.37\",\"MAT.25.40\",\"GIL25.40.03\",\"BAR25.40.02\"]}]},{\"heading\":\"Depart, and the same question\",\"verses\":[41,42,43,44,45,46],\"flow\":[{\"text\":\"To the left hand the King speaks the mirror of the welcome, with the same list turned around: I was hungry and you gave me no food. Wesley notes who the fire was not first meant for:\",\"evidence\":[\"MAT.25.41\",\"MAT.25.42\",\"MAT.25.43\",\"WES25.41.01\"]},{\"quote\":\"WES25.41.01\",\"from\":1,\"to\":1},{\"text\":\"Look at what the charge lacks. It names no crimes, only what was left undone. Chrysostom presses how little it would have taken:\",\"evidence\":[\"MAT.25.42\",\"MAT.25.43\",\"CHR25.42-43.1.05\"]},{\"quote\":\"CHR25.42-43.1.05\",\"from\":1,\"to\":3},{\"text\":\"They too ask, when did we see you? The King gives the same answer in reverse. Barnes presses on what the condemnation rests on:\",\"evidence\":[\"MAT.25.44\",\"MAT.25.45\",\"BAR25.45.01\"]},{\"quote\":\"BAR25.45.01\",\"from\":2,\"to\":4},{\"text\":\"The passage ends with two roads side by side, eternal punishment and eternal life. Augustine puts both before his hearers and then turns to a vivid line about Christ. His talk of buying is best heard beside the passage's own word inherit, since the kingdom was already prepared. What lands is the last line:\",\"evidence\":[\"MAT.25.46\",\"MAT.25.34\",\"AUG25.34-46.1.05\"]},{\"quote\":\"AUG25.34-46.1.05\",\"from\":4,\"to\":7},{\"text\":\"Here is where the opening question lands. According to this passage, the King has been in the hungry, the stranger and the prisoner all along. The only thing left to settle is whether we look.\",\"evidence\":[\"MAT.25.40\",\"MAT.25.45\",\"AUG25.34-46.1.05\"]}]}],\"rabbi_road\":{\"text\":\"Take this passage to a single line in Proverbs: pity on the poor is a loan to the LORD, and he will reward it. A straight reading of Matthew might leave us thinking the King simply approves of kindness. Proverbs puts it in the language of lending, and that changes the picture. The one at the door is not only a person in need. Behind that person stands the one who counts the gift as given to himself and keeps the account. Gill adds that the repayment is not a debt owed but a matter of grace, which fits the surprise in Matthew. The righteous had kept no books and remembered nothing, yet the King remembered. Go back to the throne with this: what we give away quietly is not lost, and we need not be the ones to tally it.\",\"evidence\":[\"PRO.19.17\",\"MAT.25.34\",\"MAT.25.37\",\"MAT.25.40\",\"GIL19.17.02\"],\"quote\":[\"GIL19.17.02\"],\"prompt\":\"Who is one person within your reach this week whom you could help as a loan to the King, and what is holding you back from looking at them?\"},\"over_the_hill\":{\"text\":\"The next stop stays with the poor and puts two ways of living side by side: giving, and closing the eyes. Think of the goats, who asked when they had ever seen him. A closed eye never sees the need. Come see what this old proverb promises to the open hand and warns to the closed one.\",\"evidence\":[\"PRO.28.27\",\"MAT.25.44\"]}}"
+  },
+  {
+   "n": 3,
+   "cost": 0.2442,
+   "usage": {
+    "input_tokens": 53313,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5620,
+    "output_tokens_details": {
+     "thinking_tokens": 3124
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "problems": [],
+   "stats": {
+    "ai_chars": 4260,
+    "teacher_chars": 3351,
+    "ai_share": 55,
+    "teachers": 6,
+    "quotations": 11
+   },
+   "reply": "{\"title\":\"When Did We See You?\",\"opening\":{\"text\":\"Two groups stand before the King, and both ask the same startled question: when did we ever see you? One group is astonished to be thanked. The other is astonished to be charged. This passage is about the day the Son of Man comes in glory, the nations are gathered, and a shepherd sorts sheep from goats. What the King weighs is plain and small: food, drink, a welcome, clothes, a visit. He counts all of it as done to him. The question to carry through is this: where has the King been standing all along, and have we been looking?\",\"evidence\":[\"MAT.25.31\",\"MAT.25.32\",\"MAT.25.37\",\"MAT.25.40\",\"MAT.25.44\",\"MAT.25.45\"]},\"sections\":[{\"heading\":\"The throne and the sorting\",\"verses\":[31,32,33],\"flow\":[{\"text\":\"The scene opens far above any street. The Son of Man comes in his glory with all the holy angels and sits on his throne. Wesley feels the weight of it as a reader:\",\"evidence\":[\"MAT.25.31\",\"WES25.31.01\"]},{\"quote\":\"WES25.31.01\",\"from\":3,\"to\":3},{\"text\":\"All the nations are gathered and divided like sheep and goats, the sheep on the right hand and the goats on the left. Calvin asks what the waiting tells us about the present:\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]},{\"quote\":\"CAL25.32.03\",\"from\":1,\"to\":1},{\"text\":\"Put these side by side and here is a thought to carry: until that day the flock is mixed, so sorting people is not our work now. The passage gives us no list of who is a goat. It asks what we do with the days before the sorting.\",\"evidence\":[\"MAT.25.32\",\"MAT.25.33\",\"CAL25.32.03\"]}]},{\"heading\":\"Come, inherit\",\"verses\":[34,35,36],\"flow\":[{\"text\":\"The King turns first to the right hand, and his first word is welcome: inherit the kingdom prepared for you from the foundation of the world. Chrysostom lingers on that word inherit:\",\"evidence\":[\"MAT.25.34\",\"CHR25.34.1.01\"]},{\"quote\":\"CHR25.34.1.01\",\"from\":0,\"to\":2},{\"text\":\"Then comes the reason: hungry, thirsty, a stranger, naked, sick, in prison, and you came. A new believer may stumble here. Does the kingdom go to those who did enough good? Henry says the deeds are evidence, not a price:\",\"evidence\":[\"MAT.25.35\",\"MAT.25.36\",\"MHC25.35-36.01\"]},{\"quote\":\"MHC25.35-36.01\",\"from\":2,\"to\":2},{\"text\":\"Hold the two together. The kingdom was prepared before they did anything, and what they did shows whose they are. Notice how ordinary the list is: bread, water, an open door, a coat, a visit.\",\"evidence\":[\"MAT.25.34\",\"MAT.25.35\",\"MAT.25.36\",\"MHC25.35-36.01\",\"CHR25.34.1.01\"]}]},{\"heading\":\"When did we see you?\",\"verses\":[37,38,39,40],\"flow\":[{\"text\":\"The righteous are surprised. They remember no moment of serving the King, only hungry people. Henry hears humility in it, and a lesson about where Christ is found:\",\"evidence\":[\"MAT.25.37\",\"MAT.25.38\",\"MAT.25.39\",\"MHC25.37-39.03\"]},{\"quote\":\"MHC25.37-39.03\",\"from\":5,\"to\":7},{\"text\":\"The King answers that whatever they did to one of the least of these my brothers, they did to him. Who are these brothers? The words leave room. Barnes sets out two readings:\",\"evidence\":[\"MAT.25.40\",\"BAR25.40.02\"]},{\"quote\":\"BAR25.40.02\",\"from\":0,\"to\":1},{\"text\":\"Calvin speaks of his people, and what he draws out is the weight of the statement:\",\"evidence\":[\"MAT.25.40\",\"CAL25.40.01\"]},{\"quote\":\"CAL25.40.01\",\"from\":2,\"to\":3},{\"text\":\"I will not settle the first question for you. But the passage asks something plainer first: a person in front of us, and bread or a visit.\",\"evidence\":[\"MAT.25.37\",\"MAT.25.40\",\"BAR25.40.02\",\"CAL25.40.01\"]}]},{\"heading\":\"Depart, and the same question\",\"verses\":[41,42,43,44,45,46],\"flow\":[{\"text\":\"To the left hand the King speaks the mirror of the welcome, the same list turned around: I was hungry and you gave me no food. Wesley notes who the fire was not first meant for:\",\"evidence\":[\"MAT.25.41\",\"MAT.25.42\",\"MAT.25.43\",\"WES25.41.01\"]},{\"quote\":\"WES25.41.01\",\"from\":1,\"to\":1},{\"text\":\"Look at what the charge lacks. It names no crimes, only what was left undone. Chrysostom presses how little it would have taken:\",\"evidence\":[\"MAT.25.42\",\"MAT.25.43\",\"CHR25.42-43.1.06\"]},{\"quote\":\"CHR25.42-43.1.06\",\"from\":0,\"to\":0},{\"text\":\"They too ask, when did we see you? The King answers in reverse. Barnes presses on what the condemnation rests on:\",\"evidence\":[\"MAT.25.44\",\"MAT.25.45\",\"BAR25.45.01\"]},{\"quote\":\"BAR25.45.01\",\"from\":2,\"to\":4},{\"text\":\"The passage ends with two roads side by side, eternal punishment and eternal life. Augustine turns to a vivid picture of Christ. His talk of buying is best heard beside the passage's own word inherit. What lands is the last line:\",\"evidence\":[\"MAT.25.46\",\"MAT.25.34\",\"AUG25.34-46.1.05\"]},{\"quote\":\"AUG25.34-46.1.05\",\"from\":4,\"to\":7},{\"text\":\"Here is where the opening question lands. According to this passage, the King has been in the hungry, the stranger and the prisoner all along. What remains is whether we look.\",\"evidence\":[\"MAT.25.40\",\"MAT.25.45\",\"AUG25.34-46.1.05\"]}]}],\"rabbi_road\":{\"text\":\"Take this passage to one line in Proverbs: pity on the poor is a loan to the LORD, and he will reward it. A straight reading of Matthew might leave us thinking the King simply approves of kindness. Proverbs speaks of lending, and that changes the picture. The one at the door is a person in need, and behind that person stands the one who counts the gift as given to himself. Gill adds that the repayment is not a debt owed but a matter of grace, which fits the surprise in Matthew. The righteous kept no books and remembered nothing, yet the King remembered. Go back to the throne with this: what we give away quietly is not lost, and we need not be the ones to tally it.\",\"evidence\":[\"PRO.19.17\",\"MAT.25.34\",\"MAT.25.37\",\"MAT.25.40\",\"GIL19.17.02\"],\"quote\":[\"GIL19.17.02\"],\"prompt\":\"Who is one person within your reach this week that you could help as a loan to the King, and what is holding you back from looking at them?\"},\"over_the_hill\":{\"text\":\"The next stop stays with the poor and sets two ways of living side by side: the one who gives, and the one who closes his eyes. After a judgment scene that turned on who looked and who did not, see what this proverb promises the open hand and what it warns the closed one.\",\"evidence\":[\"PRO.28.27\"]}}"
+  }
+ ],
+ "spent": 1.1002,
+ "result": "passed",
+ "critic": {
+  "cost": 0.0538,
+  "usage": {
+   "input_tokens": 8197,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1947,
+   "output_tokens_details": {
+    "thinking_tokens": 1564
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "notes": [
+   {
+    "where": "sections[3].flow (final text block)",
+    "issue": "The study says earlier that the meaning of 'my brothers' is open (Barnes gives two readings, and the author declines to settle it). The closing then states flatly that 'the King has been in the hungry, the stranger and the prisoner all along', which treats the disputed reading as settled.",
+    "severity": "serious"
+   },
+   {
+    "where": "sections[3].flow (Augustine intro text)",
+    "issue": "Augustine says 'purchase this... earn this', which a new believer could read as earning salvation. The study's fix, that his buying talk is 'best heard beside' the word inherit, is the AI's own reconciliation. Augustine does not say it, and the study does not mark it as the AI's own reading.",
+    "severity": "minor"
+   },
+   {
+    "where": "sections[3].flow (Chrysostom intro text)",
+    "issue": "The study says Chrysostom 'presses how little it would have taken'. His passage is about how even a hungry dog or wild beast moves us to pity, so seeing the Lord hungry should move us even more. He does not argue that the help would have cost little.",
+    "severity": "minor"
+   }
+  ]
+ }
+}
