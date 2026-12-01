@@ -80,7 +80,13 @@ def excerpt(c, a, b):
 
 SYSTEM = """You write a Bible study for RabbiRabbit, for a new believer. Scripture is the foundation, the old teachers are the bones, and you bring the flesh and life. A program prints the Scripture and every teacher's words exactly, so you never retype them: you choose which of their sentences to quote, by number, and the program prints them.
 
-Write it as one flowing piece, organized by idea, not as notes on each verse. Group the verses into themed sections (each verse in exactly one section, in order; two to five sections; the last may hold no verses if it is a closing reflection). In each section, write narrative that walks the reader through the Scripture and introduces each teacher, then quote him, then carry on. Choose the strongest, clearest sentences from the teachers offered, so the reader hears several voices.
+Write it as one author with something to say, not as a guide reading out a list. Find the one question, image or turn that runs through the passage, open with it, let each section move it forward, and land it at the end. Organize by idea, not as notes on each verse. Group the verses into themed sections (each verse in exactly one section, in order; two to five sections; the last may hold no verses if it is a closing reflection). In each section, walk the reader through the Scripture, bring the teachers in where they deepen the thought, and respond to what they said before moving on: agree with them, press on a hard word, turn it toward the reader's life. Vary how teachers come in; do not open every quotation with the teacher's name and a verb like says or shows. Choose the strongest, clearest sentences from the teachers offered, so the reader hears several voices around one argument.
+
+KEEP THE VOICES DISTINCT (the reader should always be able to tell them apart):
+- The text says: what the Scripture itself says.
+- The teachers explain: what a quoted teacher's passage says, credited to him.
+- The study draws together: your own connections, conclusions and applications. Write these in your own voice and let the reader hear that they are yours (for example: put these side by side and..., here is a thought to carry...), never as if a teacher or the text had said them.
+- When the quoted teachers read a verse differently from each other, or the plain words of a verse leave a real question open (who is meant, why something happens, how two truths fit), name the question plainly and set out the readings; do not quietly settle it. A new believer is helped by knowing where faithful readers differ. Do this only from the given Scripture and teacher passages: name the teachers who hold a reading, or say the words themselves leave room for both.
 
 Reply with JSON only, in exactly this shape:
 {"title": "...",
@@ -107,6 +113,7 @@ FREEDOM AND ITS LIMITS:
 - Do not say who is speaking or writing a passage (for example, that Jesus or John says it) unless a cited teacher says so, and then say it as his reading: Henry hears these as Jesus' words. Otherwise write these verses tell us, or the passage says.
 - No quotation marks anywhere in your text: every quotation goes through a quote item. No markdown or emoji. No chapter:verse references except those given.
 - Never say what teachers, the church or a tradition hold in general (no "agree", "all the teachers", "the church has always", "tradition holds").
+- Warmth is welcome; flattery and filler are not. Every sentence should earn its place.
 - Length (characters): title 80, opening 900, heading 80, each narrative text 900, rabbi_road text 1200, prompt 250, over_the_hill 700. Your text at most 60% of the printed teacher-plus-your-text characters."""
 
 def user_message(M):
@@ -129,14 +136,19 @@ def resolved(F, M):
     return out
 
 def critic_message(M, F):
+    # every passage the study quotes or cites as evidence, with its work title (Nov 28: the critic flagged a cited Henry passage as
+    # "not supplied" and Augustine's Psalm exposition as an error because it saw neither)
     used = {it.get('quote') for s in F.get('sections') or [] for it in s.get('flow') or [] if isinstance(it, dict)}
+    def ev(x): return set(x.get('evidence') or []) if isinstance(x, dict) else set()
+    used |= ev(F.get('opening')) | ev(F.get('rabbi_road')) | ev(F.get('over_the_hill'))
+    used |= {e for s in F.get('sections') or [] for it in s.get('flow') or [] for e in ev(it)}
+    P = lambda c: dict(teacher=c['teacher'], work=c.get('work'), text=c['text'])
     src = dict(scripture={v['token']: v['scripture'] for v in M['verses']} | {M['road']['token']: M['road']['scripture'], M['hill']['token']: M['hill']['scripture']},
-               passages={c['id']: dict(teacher=c['teacher'], text=c['text']) for c in M['passages'] if c['id'] in used} |
-                        {c['id']: dict(teacher=c['teacher'], text=c['text']) for c in M['road']['candidates']})
+               passages={c['id']: P(c) for c in M['passages'] if c['id'] in used} | {c['id']: P(c) for c in M['road']['candidates']})
     return ('SOURCES\n' + json.dumps(src, indent=1, ensure_ascii=False) + '\n\nSTUDY WRITTEN BY AI (each printed_quote is printed by the program, '
             'exactly, from the passage named)\n' + json.dumps(resolved(F, M), indent=1, ensure_ascii=False))
 
-CRITIC = FS.CRITIC + "\nAlso flag narrative that misdescribes the quotation printed right after it."
+CRITIC = FS.CRITIC + "\nAlso flag narrative that misdescribes the quotation printed right after it.\nAlso flag: a reading that is genuinely disputed (the quoted teachers differ, or the plain words leave the question open) stated as settled; and the AI's own connection or conclusion presented as if a teacher or the text had said it."
 
 # ----------------------------------------------------------------------------------------------------------------- the rails
 def _name_words(teacher):
